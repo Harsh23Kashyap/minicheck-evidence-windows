@@ -10,8 +10,8 @@ Finite native SVG packet travel explains source/window/neighbor-pair flow. Repla
 
 Code/writing cleanup retained the checkpoint/data gate, source attribution, frozen protocol, uncertainty and pending state. No random spacing, artificial typos, model-inference simulation or invented positive result was added. Python source was formatted/linted and web source formatted with Prettier. Tests validate sample grouping, window boundaries and undefined/tied-threshold behavior.
 
-Standalone Unslop credit: Damir Sokolovsky (@heydamir), https://github.com/heydamir/unslop, CC BY4.0, source commit620163eedb3529d9cd23a3994ed8d287d06f760d. The recovered temporary checkout was read; its availability is not assumed permanent.
+Standalone Unslop credit: Damir Sokolovsky (@heydamir), https://github.com/heydamir/unslop, CC BY 4.0, source commit 620163eedb3529d9cd23a3994ed8d287d06f760d. The recovered temporary checkout was read; its availability is not assumed permanent.
 
 ## Required final checks
 
-After actual inference: root captures desktop/tablet/phone and200% text, interacts with every unique control, reviews light/dark and speech/tree/keyboard coverage separately, runs settled-color axe and hosted performance, fixes blockers and records limitations. Clipboard contents, print output and actual VoiceOver speech must not be marked passed without observation.
+After actual inference: root captures desktop/tablet/phone and 200% text, interacts with every unique control, reviews light/dark and speech/tree/keyboard coverage separately, runs settled-color axe and hosted performance, fixes blockers and records limitations. Clipboard contents, print output and actual VoiceOver speech must not be marked passed without observation.

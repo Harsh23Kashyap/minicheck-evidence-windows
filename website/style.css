@@ -17,13 +17,13 @@
   color-scheme: light;
 }
 .dark {
-  --paper: #202923;
-  --surface: #29352d;
-  --ink: #e9eee5;
-  --muted: #b8c5b8;
-  --line: #59685a;
-  --raised: #354538;
-  --accent: #e3ae93;
+  --paper: #24242b;
+  --surface: #303038;
+  --ink: #f3efeb;
+  --muted: #c4bdb8;
+  --line: #6b6664;
+  --raised: #403b3b;
+  --accent: #f5ac9f;
   --good: #a7cfb2;
   color-scheme: dark;
 }
@@ -302,6 +302,45 @@ select {
   grid-template-columns: 300px minmax(0, 1fr);
   gap: 32px;
 }
+.review-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.review-controls p {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: calc(13px * var(--font-scale));
+}
+.review-controls [aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+.results-secondary {
+  margin-top: 40px;
+}
+.results-secondary h3 {
+  margin-bottom: 16px;
+}
+.results-plot .reference-line {
+  stroke: var(--muted);
+  stroke-dasharray: 5 5;
+}
+.results-plot .axis-line {
+  stroke: var(--line);
+}
+.results-plot .score-supported {
+  fill: var(--good);
+}
+.results-plot .score-unsupported {
+  fill: var(--accent);
+}
 #case-count {
   font-size: calc(13px * var(--font-scale));
   color: var(--muted);
@@ -551,6 +590,15 @@ details p {
   max-height: 65vh;
   overflow: auto;
 }
+#ui-editor-modal {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
 #ui-edit-bar > div:first-child,
 #ui-edit-bar > div:first-child > div {
   flex-wrap: wrap;
@@ -669,6 +717,7 @@ details p {
   #ui-edit-bar,
   #ui-editor-modal,
   .bench-controls,
+  .review-controls,
   .case-list,
   .method-buttons,
   #replay {

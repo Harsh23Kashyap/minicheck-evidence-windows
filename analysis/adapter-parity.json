@@ -1,0 +1,23 @@
+{
+  "cases_checked": 160,
+  "baseline_chunks_exact_match": true,
+  "baseline_input_ids_and_attention_masks_exact_match": true,
+  "upstream_inference_sha256": "325292ec98f0e0902ada035d0e0d0395017082bd1b12a7a8e63e2d15df012d5a",
+  "chunk_counts": {
+    "baseline": 227,
+    "windows": 513,
+    "neighbors": 866,
+    "unique_calls": 1006
+  },
+  "truncated_chunk_counts": {
+    "baseline": 0,
+    "windows": 0,
+    "neighbors": 0
+  },
+  "max_untruncated_input_tokens": {
+    "baseline": 972,
+    "windows": 492,
+    "neighbors": 772
+  },
+  "scope": "input-policy parity only; not model-output parity or numerical-precision parity"
+}

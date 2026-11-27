@@ -24,14 +24,18 @@ for method, table in data["methods"].items():
     )
 rng = np.random.default_rng(20261128)
 data["comparisons"] = {}
-for method in ["windows", "neighbors"]:
-    bt = data["methods"]["baseline"]["dev"]["threshold"]
+for comparison_name, reference, method in [
+    ("windows", "baseline", "windows"),
+    ("neighbors", "baseline", "neighbors"),
+    ("neighbor_addition", "windows", "neighbors"),
+]:
+    bt = data["methods"][reference]["dev"]["threshold"]
     mt = data["methods"][method]["dev"]["threshold"]
     fixed = []
     regressed = []
     both_right = both_wrong = 0
     for r in test:
-        b = (r["scores"]["baseline"] > bt) == bool(r["label"])
+        b = (r["scores"][reference] > bt) == bool(r["label"])
         m = (r["scores"][method] > mt) == bool(r["label"])
         if not b and m:
             fixed.append(r["id"])
@@ -45,7 +49,7 @@ for method in ["windows", "neighbors"]:
     for _ in range(1000):
         sample = [test[i] for i in rng.integers(0, len(test), len(test))]
         labels = [r["label"] for r in sample]
-        b = metrics(labels, [r["scores"]["baseline"] for r in sample], bt)[
+        b = metrics(labels, [r["scores"][reference] for r in sample], bt)[
             "balanced_accuracy"
         ]
         m = metrics(labels, [r["scores"][method] for r in sample], mt)[
@@ -53,7 +57,9 @@ for method in ["windows", "neighbors"]:
         ]
         if b is not None and m is not None:
             values.append(m - b)
-    data["comparisons"][method] = {
+    data["comparisons"][comparison_name] = {
+        "reference_method": reference,
+        "extension_method": method,
         "fixed": fixed,
         "regressed": regressed,
         "both_correct": both_right,

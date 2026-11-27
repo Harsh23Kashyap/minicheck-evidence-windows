@@ -6,7 +6,9 @@ import argparse
 import csv
 import hashlib
 import json
+import math
 import platform
+import subprocess
 import time
 from collections import defaultdict
 from itertools import pairwise
@@ -15,6 +17,43 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = "lytang/MiniCheck-Flan-T5-Large"
 REVISION = "96eafd01cee2d16cf81aaa2fb226b14f422a37b3"
+
+
+def file_digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def provenance(device, torch, transformers):
+    checkpoint = json.loads((ROOT / "data/checkpoint/verified.json").read_text())
+    paths = [
+        "PROTOCOL.md",
+        "scripts/study.py",
+        "scripts/report_extra.py",
+        "data/aggre_fact_sota.csv",
+        "results/sample-manifest.json",
+        "sources/minicheck--inference.py",
+    ]
+    return {
+        "model": MODEL,
+        "model_revision": REVISION,
+        "checkpoint": checkpoint,
+        "data_repository": "Liyan06/AggreFact",
+        "data_revision": "f0654b245232cd724d5caa5db4950abfb12d795e",
+        "source_hashes": {p: file_digest(ROOT / p) for p in paths},
+        "git_commit_at_start": subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True
+        ).strip(),
+        "device": device,
+        "precision": "float32",
+        "python": platform.python_version(),
+        "platform": platform.platform(),
+        "torch": torch.__version__,
+        "transformers": transformers.__version__,
+        "word_limits": {"baseline": 500, "windows": 180, "neighbors": 360},
+        "oversize_sentence_policy": "retain a complete sentence; may exceed limit",
+        "max_input_tokens": 2048,
+        "threshold_rule": "score > threshold",
+    }
 
 
 def digest(text):
@@ -183,6 +222,26 @@ def run(device, pilot):
     rows = json.loads((ROOT / "data/sample.json").read_text())
     if pilot:
         rows = rows[:2]
+    run_provenance = provenance(device, torch, transformers)
+    run_path = ROOT / (
+        "results/private-pilot-run.json" if pilot else "results/private-run.json"
+    )
+    if run_path.exists():
+        previous = json.loads(run_path.read_text())
+        # A resume must use the same scorer, sample, protocol, checkpoint and device.
+        for key in [
+            "model_revision",
+            "checkpoint",
+            "source_hashes",
+            "device",
+            "precision",
+            "torch",
+            "transformers",
+        ]:
+            if previous[key] != run_provenance[key]:
+                raise ValueError(f"Resume provenance changed: {key}")
+    else:
+        run_path.write_text(json.dumps(run_provenance, indent=2) + "\n")
     model = (
         AutoModelForSeq2SeqLM.from_pretrained(
             str(ROOT / "data/checkpoint")
@@ -240,6 +299,8 @@ def run(device, pilot):
                 probability = torch.softmax(
                     result.logits[0, 0, [3, 209]].float(), dim=-1
                 )[1].item()
+            if not math.isfinite(probability) or not 0 <= probability <= 1:
+                raise ValueError("Nonfinite or out-of-range model probability")
             if device == "mps":
                 torch.mps.synchronize()
             cache[chunk] = {
@@ -284,8 +345,14 @@ def report():
             (ROOT / "results/private-predictions.jsonl").read_text().splitlines(),
         )
     )
+    manifest = json.loads((ROOT / "results/sample-manifest.json").read_text())
+    if len(rows) != len(manifest) or {r["id"] for r in rows} != {
+        r["id"] for r in manifest
+    }:
+        raise ValueError("Complete one prediction for every frozen sampled case first")
     output = {
         "scope": "Original AggreFact SOTA diagnostic sample; not full LLM-AggreFact",
+        "provenance": json.loads((ROOT / "results/private-run.json").read_text()),
         "methods": {},
         "rows": [],
     }

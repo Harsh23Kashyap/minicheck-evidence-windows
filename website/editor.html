@@ -1448,7 +1448,9 @@
   </div>
 </dialog>
 <div
-  id="ui-toolbar" role="region" aria-label="Page tools"
+  id="ui-toolbar"
+  role="region"
+  aria-label="Page tools"
   style="
     position: fixed;
     bottom: 16px;
@@ -1982,6 +1984,7 @@
     if (styleEl) styleEl.textContent = editorStylesCache;
     restoreEditControls(isEditing);
     closeSourceEditor();
+    if (!isEditing) document.dispatchEvent(new Event("ui-content-restored"));
   }
   document
     .getElementById("editor-area")
@@ -2022,19 +2025,5 @@
         closeSourceEditor();
       else if (isEditing) cancelEdits();
     }
-  });
-  document.querySelectorAll("pre").forEach((pre) => {
-    const copy = document.createElement("button");
-    copy.textContent = "Copy";
-    copy.addEventListener("click", async () => {
-      await navigator.clipboard.writeText(
-        pre.querySelector("code")?.textContent || pre.textContent,
-      );
-      copy.textContent = "Copied";
-      setTimeout(() => {
-        copy.textContent = "Copy";
-      }, 1500);
-    });
-    pre.before(copy);
   });
 </script>

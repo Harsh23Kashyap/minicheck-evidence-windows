@@ -26,6 +26,7 @@
   const percent = (value) => (value * 100).toFixed(1) + "%";
   let selected = data.rows.find((r) => r.split === "test")?.id,
     method = "baseline",
+    review = "all",
     paused = false,
     animation;
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
@@ -37,6 +38,10 @@
       (r) =>
         r.split === split &&
         (source === "all" || r.source === source) &&
+        (review === "all" ||
+          (r.scores &&
+            r.scores.baseline > data.methods.baseline.dev.threshold !==
+              r.scores.neighbors > data.methods.neighbors.dev.threshold)) &&
         (r.id + " " + r.claim_excerpt).toLowerCase().includes(term),
     );
   }
@@ -68,6 +73,13 @@
         '<h3 id="claim-heading">No selected claim</h3><p>Clear a filter to inspect the saved sample.</p>';
       return;
     }
+    const evidence = row.evidence_excerpts?.[method];
+    const windowName = (index) => {
+      const count = row.windows?.windows.length || 0;
+      return method === "neighbors" && index >= count
+        ? "Pair " + (index - count + 1) + "+" + (index - count + 2)
+        : "Window " + (index + 1);
+    };
     let html =
       '<div class="sample-meta"><span>' +
       escape(row.id) +
@@ -75,9 +87,13 @@
       (row.label ? "supported" : "unsupported") +
       '</span></div><h3 class="claim" id="claim-heading">' +
       escape(row.claim_excerpt) +
-      '</h3><div class="source-excerpt"><p>Source excerpt</p><p>' +
-      escape(row.doc_excerpt) +
-      '</p><p class="caption">Short excerpt; the score used the complete sampled document.</p></div><div class="method-buttons" role="group" aria-label="Evidence policy">';
+      '</h3><div class="source-excerpt"><p>' +
+      (evidence
+        ? "Highest-scoring evidence · " + windowName(evidence.window_index)
+        : "Source excerpt") +
+      "</p><p>" +
+      escape(evidence?.text || row.doc_excerpt) +
+      '</p><p class="caption">Short excerpt. All policies scored the complete article in windows. A high-scoring window is not a verified explanation.</p></div><div class="method-buttons" role="group" aria-label="Evidence policy">';
     for (const key of Object.keys(names))
       html +=
         '<button data-method="' +
@@ -108,8 +124,8 @@
         ' the benchmark label.</p><div class="window-list" aria-label="Saved scores by evidence window">';
       row.windows[method].forEach((window, index) => {
         html +=
-          '<div class="window-row"><span>Window ' +
-          (index + 1) +
+          '<div class="window-row"><span>' +
+          windowName(index) +
           '</span><div class="track" aria-hidden="true"><div class="fill" style="width:' +
           Math.round(window.p * 1000) / 10 +
           '%"></div></div><span>' +
@@ -123,6 +139,16 @@
     $("case-detail").innerHTML = html;
   }
   function render() {
+    document.querySelectorAll("[data-review]").forEach((button) => {
+      button.setAttribute(
+        "aria-pressed",
+        String(button.dataset.review === review),
+      );
+      button.disabled = button.dataset.review === "changes" && !data.methods;
+    });
+    $("review-note").textContent = data.methods
+      ? "Use the saved decisions to inspect a context-policy change before adopting it."
+      : "Decision-change queue becomes available after checkpoint inference.";
     renderList();
     renderDetail();
   }
@@ -147,6 +173,11 @@
     );
   }
   document.addEventListener("click", async (event) => {
+    if (
+      $("ui-content").isContentEditable &&
+      event.target.closest("#ui-content")
+    )
+      return;
     const row = event.target.closest("[data-case]");
     if (row) {
       selected = row.dataset.case;
@@ -158,6 +189,17 @@
       method = choice.dataset.method;
       renderDetail();
       document.querySelector('[data-method="' + method + '"]')?.focus();
+    }
+    const queue = event.target.closest("[data-review]");
+    if (queue) {
+      review = queue.dataset.review;
+      document.querySelectorAll("[data-review]").forEach((button) => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.review === review),
+        );
+      });
+      render();
     }
     if (event.target.closest("#theme")) {
       const dark = document.documentElement.classList.toggle("dark");
@@ -190,7 +232,19 @@
   document.addEventListener("change", (event) => {
     if (["source", "split"].includes(event.target.id)) render();
   });
-  document.addEventListener("ui-content-restored", render);
+  document.addEventListener("ui-content-restored", () => {
+    render();
+    $("theme").textContent = document.documentElement.classList.contains("dark")
+      ? "Light theme"
+      : "Dark theme";
+    $("motion").textContent = reduced.matches
+      ? "Reduced motion"
+      : paused
+        ? "Enable motion"
+        : "Pause motion";
+    $("motion").disabled = reduced.matches;
+    $("motion").setAttribute("aria-pressed", String(paused));
+  });
   document.addEventListener("ui-font-scale", adaptScale);
   new MutationObserver(adaptScale).observe(document.documentElement, {
     attributes: true,

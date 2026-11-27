@@ -62,4 +62,17 @@ with out.open("rb") as f:
     while b := f.read(8 * 1024 * 1024):
         h.update(b)
 assert h.hexdigest() == SHA, "Checkpoint digest mismatch"
+(out.parent / "verified.json").write_text(
+    json.dumps(
+        {
+            "model": "lytang/MiniCheck-Flan-T5-Large",
+            "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+            "bytes": SIZE,
+            "sha256": SHA,
+            "source": URL,
+        },
+        indent=2,
+    )
+    + "\n"
+)
 print("Verified checkpoint SHA-256", h.hexdigest(), flush=True)

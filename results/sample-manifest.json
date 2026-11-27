@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "cnndm-val-0029815311da",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "b255397ee863bd8faf9def57c0f76769153d905e",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "40fe8c86ac931fef4db3f12743b62baed52fadd6a43572d52752b3bd615e616d",
+    "claim_hash": "840527145106355fa63229290b69b82de4809833ca48f9fc84e82769e7416f38"
+  },
+  {
+    "id": "cnndm-val-0049f5c35fbd",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "56eb2890091e9012101f7e354af6e64b5ce118f1",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "0a46330e015288b58e899360cd2dc9609207462c77f1389422916852b2585a0a",
+    "claim_hash": "7e03776c26fa34637627de155de13013ff0171656bbf17b88c28201c130848a4"
+  },
+  {
+    "id": "cnndm-val-004e272490ae",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "7a6310f1ca0afa6b09777e822b516fc1bf71aa34",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "8874b10a6170b77e67880fcf339892f937be51f6e11f707af3094a0475a1e5cf",
+    "claim_hash": "cab4ca5f784ad1fb8771a04adbb771ba12a372d1a154eb6ea1c5a3d9afdcfe80"
+  },
+  {
+    "id": "cnndm-val-01caef6c21da",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "9fbe37310952a1601f36004806879e7bb8e70e38",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "5704615c0843ef1a5f546cff03defb5ccba6907e969ad0634ce1ac4c72adf3ed",
+    "claim_hash": "d4817704e854e6c2b8b0f58b51d307839bd66ddb38db8fa7388f2a605b535cc9"
+  },
+  {
+    "id": "cnndm-val-01e3e0dc16ef",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "41c910f580ca0ccbb96eddc85f4f8ccfcbdac0d2",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "e4b6daf629e03e3f27e787b4d3eef72e0f214bcc4b72aa5cd7823dd3a984f56e",
+    "claim_hash": "32f1c4a1cf383f16b4160fe4116d57a33280982ccbd88510efe5fb88a3d9432d"
+  },
+  {
+    "id": "cnndm-val-01ff59d6c24c",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "8012ab9261e117ab47a2759b3c0b628f2a007a82",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "92cb599bc610a62c49eccc5d47cc144c89f80c478fb64acd0535c3007b7f55cd",
+    "claim_hash": "ba2156ed8d9bddf0a5df84bda20aec8c73d7c3d542648721ba3e8a5169bfda72"
+  },
+  {
+    "id": "cnndm-val-023990db0c6c",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "1a66c736410d7a0b1b09f0b7da89a9b6b0832985",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "d233cb0c0560f58057bfd006579f7e02a8c46e0c26805503401faff50cc83ff4",
+    "claim_hash": "0af5eb7ff7154450dcef1c992c958fc8ae75348420e1212a7903aca1e4059398"
+  },
+  {
+    "id": "cnndm-val-02a17c29a3ce",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "e428e25bbf8e06643154ce31b7c6fab64c81e857",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "22b6b7ef022e6d65dcc80f9d3c3aa8ea1be07916807a033a32e9b36fd503d6fa",
+    "claim_hash": "94600e31114d4d6e578e673c48ec4bc90a4dd3b6588eba86d84be04213209a49"
+  },
+  {
+    "id": "cnndm-val-035719f84037",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "5be0a9584b051175d9f4842a143b76385335d96a",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "5bee996ad1998b5a6aed54fad680e3bd2b0ddeffaafa8648ffd20d6c52426276",
+    "claim_hash": "1fb7aaca97a03ae73a5143290b428bf4584be060ea9450021400df6c82287a22"
+  },
+  {
+    "id": "cnndm-val-036497dae201",
+    "source": "cnndm",
+    "source_dataset": "Polytope",
+    "original_id": "b6-10",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "0998a4fda6b9e406634df864beaa5e978e6144c6f62fa14acaad650623e97e74",
+    "claim_hash": "ca601da95e9fb29a90e64be0947a7111ea771f161a07293dd71b0d28ad2f3477"
+  },
+  {
+    "id": "cnndm-val-03db6ca5abb8",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "2c37d44d03ce2e91310339d884d33ee5aabf9abc",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "9e07be84646adeea9c70f554da1bd26c7738f65436873b57e79ff15064bc8913",
+    "claim_hash": "53c8ad8a2eac54ae6d1b9f0a885f25f6988635885ae51b4f4d61a4a331bbdd12"
+  },
+  {
+    "id": "cnndm-val-04232348ca8f",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "b5aff3a71cd5820e133fa291399618b65bb6fb5a",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "b505fd8cbcd0bd5740b3f8b1a0a27f2cbe6a628bfc8f22bdc4e5e6bdd4ae977a",
+    "claim_hash": "542874857cc334ed1e539b8a7c4eabb4c4b6adf94ab9f941d2b7a531381ee1be"
+  },
+  {
+    "id": "cnndm-val-043ccf39c6da",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "20b231e56a0a2104a96e167659222986fbcaeddd",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "323ab3a6195dbdbcfaaa227c91bd203d29efde2551b94d141c5a186bb5ad6880",
+    "claim_hash": "0d19233776243192d1120d01baa03f2e95fc1156b575aaf9119291cb86df1e92"
+  },
+  {
+    "id": "cnndm-val-054912bc1b04",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "4fb64a2298e18626db776fccf834be87388827e0",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "dddcd672892ed86bd3eaf115d22322d8b27bbaae4f920ebaa2100f29a85cc880",
+    "claim_hash": "ac144eb8ab6a2be4c63b23ed2f0dabbe23a97e603dd3cb315e82240087215259"
+  },
+  {
+    "id": "cnndm-val-05d5bac2aad6",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "266240ecac4086150063a0086473eab55727b3b3",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "5c072a0551d02ee958907a8925f55fcb301db4363d612ddf3544d9e793020992",
+    "claim_hash": "7fa5c65f5e431e19d379c2b117e41032ed768d682ed202081036092ca7c6ee19"
+  },
+  {
+    "id": "cnndm-val-05d9442f575b",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "e06ff0eb7c4fa4416fda84a9a239b15480c5a9d9",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "297bbbf12b565eadac3407b213258571507df2aa5902e145d916371256b48a45",
+    "claim_hash": "97d229bfe9d81745f6d7f78933414ea5764907aee5900309db88437243913494"
+  },
+  {
+    "id": "cnndm-val-06cafda20e27",
+    "source": "cnndm",
+    "source_dataset": "Polytope",
+    "original_id": "2-10",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "76e0093ab4628a4142e14ad3de78e87816cf7764c53e327237ac86f886edd786",
+    "claim_hash": "ed6c9b1019f7a8ac3728379a857c7c874bc37d7bc326f4ee59f3fde91d24c3b6"
+  },
+  {
+    "id": "cnndm-val-073b3e0b7a7e",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "a3b6201aca77b5bdaa5df02d6acee2be66233237",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "cd8a6500a20f5ef1f0ec95b418d6e3719e1e530701276f2b23d965790bd4b83c",
+    "claim_hash": "3febb88279e8e01d1410afd98f804cd83a41efc8399629f70e24a6f9d06b3e36"
+  },
+  {
+    "id": "cnndm-val-07d9fd7396bb",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "137ac0122ef98206953bb24be655f15307345bb7",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "433b6ce68cfc2f76ccd0f2e55de0a32f4a1ade796084c23c62d3cdd02817caee",
+    "claim_hash": "fdc9f67a71cf53720f744031b83be167cd75062c7d8041ac9938950ae21c3133"
+  },
+  {
+    "id": "cnndm-val-084eda078869",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "8764fb95bfad8ee849274873a92fb8d6b400eee2",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "ee1d586532ceb4d1e22c583afc03c4aec0a58af54008cf3b7884a7685702ea82",
+    "claim_hash": "0d9965ae3217118e2b9b90c5604a9716983abb818a70cae85560de9f5580919d"
+  },
+  {
+    "id": "cnndm-val-09baa638aedd",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "1d448f2090c737fbe32242eb26b57acf3ba8c08b",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "a9c61b2224ce7bfd81b6e3a46919c4f6a17ec9703178be88fc181a69a2ed3af2",
+    "claim_hash": "e8e34a2317b22251b2f950d5f94356d66fd3130d9794f36b1fbce1416d617645"
+  },
+  {
+    "id": "cnndm-val-09eb9ad0cd9a",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "4a593dc4c7e0b4d09bfdc66bb315c47b54eb15df",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "e7be852615a300848c078bd5a0e971704928ffe562332438e374f6d7e08f77ea",
+    "claim_hash": "a8271a21bbeaa63ac5a1b11afa06b206030b6cd1853efe41514e079bf285aee5"
+  },
+  {
+    "id": "cnndm-val-0b2306487d13",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "4511bb7f000f7781a94fd4ee9acc88b65a984cd6",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "43f95a7da72f02c1647fab0ef489ff07bee1920f0696bdcd72015fb6badd473e",
+    "claim_hash": "4888425162e800010afd26f54ad81a8d6ecefbdf92f2c40cb43036522c6ca2eb"
+  },
+  {
+    "id": "cnndm-val-0fbc2f8846a0",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "76193914c933ac43f8dec059708881a25dd6df9b",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "e3892361815c6baaac1df5a8c007babcce6c3682612fc1397b258d0b8f1290de",
+    "claim_hash": "08fb4ef2ef3a460775201d6a4cd952975e4bed7d09e180ede3ee932959c7614d"
+  },
+  {
+    "id": "cnndm-val-112b19fb3bf4",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "03c2addf1f6af4febd3098c3f8a5b632e1109dad",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "da86b72e641d66530e8f9d5fcef2d7d578d71e8331c3b83ada7e480fa3c18f57",
+    "claim_hash": "1fdb4bacd1858293c587bea9523f3d3434b3a147a3e90c1f6249e404015ae9d9"
+  },
+  {
+    "id": "cnndm-val-11b0c9755e8a",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "2d2a274c9b90ba217fbaa57351914d1920b4d354",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "a01291aa9226ee7fe95c036c74f13051d2da5ab1ade7df7c14e9c5d488778556",
+    "claim_hash": "d7f4304aa7f9184730d3cc2d7a92251af24e1a2dd0f0cb8831718f12f906a096"
+  },
+  {
+    "id": "cnndm-val-1457184751d6",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "f364b58c01042c853a5d980e094d680304273162",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "c7d4eef0d59463cf3a4bf7335586f4ff7a7fa3e11c2ee3865e30de093b6a2189",
+    "claim_hash": "3d1c9b6824a8875d7da8b9afa19b5fa75deab242df04c4a612ea154336d3eb32"
+  },
+  {
+    "id": "cnndm-val-15680e999e11",
+    "source": "cnndm",
+    "source_dataset": "SummEval",
+    "original_id": "c50d33e9749e7bb484d9b69c4f5fca35a3a50cb5",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "69aa00c6c6bba62700296c31a0508a39d975a3f42fd151e44ecff9a140fa813e",
+    "claim_hash": "460df13de00ffe8808f42a56045b91e53b809ab1972fcd9d8c377d32a3f95050"
+  },
+  {
+    "id": "cnndm-val-213db9119aab",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "6ecc56a4efa262e37beaad4f46a77a36e22f5c19",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "4e447574d94041b33ae25cad3bf095181823ab60b80e479814e9d7a546c747f7",
+    "claim_hash": "d85be38fd50626222cb2e9cf708661934d2e9be3ccb47f9c00cf08da92991d3f"
+  },
+  {
+    "id": "cnndm-val-21f495249441",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "281d340a0b9ba6fa2f5526ecd59db7cdcc1de4cc",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "8b1e3475a894bb8a12c3aae0e7a0d35e913eaf8d978a9797404b160bde64d99e",
+    "claim_hash": "84409af53ec34ba439866191eae062cca868692efffee9ea8cd66441b5239407"
+  },
+  {
+    "id": "cnndm-val-2510d2a4a5a2",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "f97442bee2acf684b1b8d5e653acea2307fc5dad",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "09c8c0cd04de791602e92f61026a6e27e4ea3bd939f83ded10b7b7a7897887ce",
+    "claim_hash": "6ebcd95a2b1db57d5eff11799327a43f6b220e7229d86fc53c23746f99d9d234"
+  },
+  {
+    "id": "cnndm-val-2bc260f20fef",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "008b20b1a9f3d4e35475fd50f574e8834530e620",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "0d7d49580bb1f9b7e8a27d44cd9627a3e2557466dc6daed4ac46881ef968e856",
+    "claim_hash": "42ddc49ffae6aa8e9e990694f4e40a67d792f0daa6fb66e4dffeb873fa9d2369"
+  },
+  {
+    "id": "xsum-val-00095f68ff7f",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "34737471",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "83379088a3a9f76e583559ea85df9634293358b85857bac40f0bf49e9544cc61",
+    "claim_hash": "180f38e454889ad09ae5c778920e4af4467c6f709374e6b6a3fc8bc359104b83"
+  },
+  {
+    "id": "xsum-val-002e07cbd000",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "40358939",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "0cceafcb909ea5705f510e88ef87c4695a8aea2a6fac3c31f999721be80cd289",
+    "claim_hash": "953d161c6c23b04f7e02ce9bf757bd5dfd76ef9f67903277ee648bcde90776ba"
+  },
+  {
+    "id": "xsum-val-003886a7842d",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "34041727",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "7a392f36c498e8f22bccd6d425607ae5b178567e187e19f2580c5f51297bddf7",
+    "claim_hash": "ec4d16347cc964ac4067268d2c41fb1a67ff48dfb0805b32647e32c17fb237ba"
+  },
+  {
+    "id": "xsum-val-006a22142f34",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "39938984",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "b784630d3c73a8e46b89fd5caa9c5d9254a945ad470e866b8a99255816ce038a",
+    "claim_hash": "88d6152992f0a7cf6bb2c7fd37c36d3490b9ab4f37c63b601cbca5251bc297c1"
+  },
+  {
+    "id": "xsum-val-0126fa608cde",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "39280810",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "c99b4a5f85bbebb537b609d9bcaaa2970eb9871e37faee1c467874aad49d1293",
+    "claim_hash": "35fa8af9cfb03007affdf8baf321ebd89bf681677b15605e79d3e65090ecbb99"
+  },
+  {
+    "id": "xsum-val-014efd61161d",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "40736025",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "e8b85217d81ef4e24076ddec85bd002a716bde2ba48adf66844c66ca9c5ff5c6",
+    "claim_hash": "b91ded48f1b0dd911b0bb99e28286f88843b9633629f78e86132d1a3135f3386"
+  },
+  {
+    "id": "xsum-val-018b94057fd5",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "38507545",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "642847b94e1e2fd0a4bd793756cde60bad72d351d22012ba3d978b15188e0716",
+    "claim_hash": "b3991d8181b57a4081555e713adb8847328dda4ea7559da64c0a7cc6cec8cf41"
+  },
+  {
+    "id": "xsum-val-02319e2960a8",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "25956108",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "a08cb5547f332a0653326bb590f906cb741e2accf0cb0760c74f17c89bd2be94",
+    "claim_hash": "c097c2bb1b0160f5fcbc0e483e0206e0328843ac62450366e13f654d501939d4"
+  },
+  {
+    "id": "xsum-val-0240948e46a0",
+    "source": "xsum",
+    "source_dataset": "Goyal21",
+    "original_id": "13681053",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "14116adf973b851a0dda729586cec8f855de9e7937b48a7aee549ab921fd3c6b",
+    "claim_hash": "6ee313007062b4afc8f43480f6c287257b61ecf061992d5abe46b9baf8607aa2"
+  },
+  {
+    "id": "xsum-val-0241c3ac979b",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "33721182",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "ad9415acd9b7f3ba8b607e6dbc8e63e7393f87e5ad676464e554d0fa7a51d47d",
+    "claim_hash": "921fcb6831357a77b450c2455e37d54d6d3731443de86be5fc281b48754271e3"
+  },
+  {
+    "id": "xsum-val-02993b3e5fee",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "27660683",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "b0c3aa468ed8d382dbffe772ef2e6373895b2fa577ed6e5b955d4a395e9ce9da",
+    "claim_hash": "2ba62be42eb28da95ecc4aaad75b0bc8b4f9191aba242297d2df151f29ec3f46"
+  },
+  {
+    "id": "xsum-val-02d545bb6bc1",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "24857052",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "7820f63ffdf255b597992344ce587dbb091ffdad692d689a808806d3355546bb",
+    "claim_hash": "3eb801cbe78d12a9e3c55d2a1cfe9089bc8d22133a9e37e3db7134513e1e6d00"
+  },
+  {
+    "id": "xsum-val-032a8c56f0da",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "34217549",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "a7ab9cb14c1763689b7ed05e82d6298494f37debc9f46d22c122bc7c2955fded",
+    "claim_hash": "596707fd82bf0aed075c63dbb0de0aa7add4b3720bf44ccda708c41c7f5e82fb"
+  },
+  {
+    "id": "xsum-val-0357d78acd18",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35354443",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "8b1f6b19e262da4dc6860267998295412133bda911557a57ca85e22ea067a4ea",
+    "claim_hash": "d327b30856739539423523929a3d46d9c9bc50f09f89767343ebe0eeb778b28a"
+  },
+  {
+    "id": "xsum-val-038a07bdc762",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "35783659",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "5b00ebf4a355349423dd87b143369ba9fc8484343dec3ea304c5d942a330fee5",
+    "claim_hash": "376050e99f2759d9eb9b6df61c35996a5a0520a2858915e350fe8015d458eb49"
+  },
+  {
+    "id": "xsum-val-03e823bd45d7",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "37207414",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "1dd7b531383b0e268dd0fa92d0fbb58b3ae3be769039efb0b30333f420010111",
+    "claim_hash": "733dfa21d8fbc648a894b539502dfc3bd5921cf7208c7a5ebe7a9c8f938b1f94"
+  },
+  {
+    "id": "xsum-val-04522e032c15",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "40163746",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "253555caa6d63e1e2e87d9e2c7a00c934a761796104b199bcc9afc9a7d5cfb27",
+    "claim_hash": "9810f1faef78874a9c942e4e416258b739ad65477d6be6402cfd34f5779be151"
+  },
+  {
+    "id": "xsum-val-0497b3597a7f",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "32680434",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "f4eb268d0b5f9eb693c7bccb09f28259bee92c26d6c42fbb03a7b7849a3a45e2",
+    "claim_hash": "6ef89eb0e9865a6291298ac2032079240890435d085c4d415120f5706b690d96"
+  },
+  {
+    "id": "xsum-val-05b963609fbc",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "38249819",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "b901906966a1635f941581a92e46363b521c4049cc9dea28ce8c148497532271",
+    "claim_hash": "9d378f7aa7526f4b6f6d236407448d5cbef50773ee4c529821a8662280824eb3"
+  },
+  {
+    "id": "xsum-val-05db4591361c",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "39738747",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "41dc4efb668dd80c455c98fb9bc71792de501744879473c0c10d094dd4856680",
+    "claim_hash": "e1b32ee7633c53e75e305672689e37b92a0130c1319a571c945b02c079867eeb"
+  },
+  {
+    "id": "xsum-val-06539e3ab2b6",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "19940336",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "42a53323db585c76d32e3b526f80acb4a3f201175799f8ca8c7aa055bf00827b",
+    "claim_hash": "44f889fd6e736b217e1448a2ae04c317c444a13ecdebe6bacacb4906674786b1"
+  },
+  {
+    "id": "xsum-val-068239ec381b",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "33654344",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "43929191a601dba772c861c5d91bc7c93dc5dbbd38288bd5066be08e3061343b",
+    "claim_hash": "3801d9205064268e43cdfde3138e4cd092540b8e5967365e430bfe08abf98322"
+  },
+  {
+    "id": "xsum-val-06e1933e9219",
+    "source": "xsum",
+    "source_dataset": "Goyal21",
+    "original_id": "27152271",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "a11af3a4d85bfd7913d27439d4a024fdb45366f860924408756fb55d9ba8cfc9",
+    "claim_hash": "330c2f3f4e3e86a351a7499750ae882bef58fdfdaca0cebcd95af2ce6074a876"
+  },
+  {
+    "id": "xsum-val-070f42ef35c6",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "40642594",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "59b428508610e56123988de04408364a2cdac5ae5bc3492e155a8a641bc112e4",
+    "claim_hash": "4c9df1fde80683a1b7543cf50046da3e72d55128ba8e96b66ab576c59ab7dc28"
+  },
+  {
+    "id": "xsum-val-07365b306ca7",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "14844413",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "5c2ca04f33f8c3f54e1207fa9465243f8ca5c4448e3eccb9f4544488a521b14a",
+    "claim_hash": "6b0b8e6a39507d77d3e178355b485d396360e5d3a12fa9e47e73960d74e110dc"
+  },
+  {
+    "id": "xsum-val-07380b70f86e",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "34970935",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "2c673ccafd4d1e9bba8a659a6034c0e13f40804c5167c2d8e458090751901192",
+    "claim_hash": "35370d3dc32862933ac7e416804e88a0ff2f23916215948fafedea89af55eaa7"
+  },
+  {
+    "id": "xsum-val-07718b8d1013",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "34898495",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "4128608a9102d569d5c2abf8bc8b81fd472ac033583bd308204bb395932059d4",
+    "claim_hash": "0cb4478a9b8b85f08728589907c423ab2799dd352713917685bf3214bc6d815f"
+  },
+  {
+    "id": "xsum-val-07a428150e1a",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "36555197",
+    "split": "dev",
+    "label": 1,
+    "doc_hash": "0bea814a626f2b8b93ef94d1c079822986e2e989a8d87e670b9568b267699768",
+    "claim_hash": "6923e809ac67979d9fac85903e4f8a97e1e6520df06f22aa517b4b896907f75e"
+  },
+  {
+    "id": "xsum-val-08c31a762506",
+    "source": "xsum",
+    "source_dataset": "Goyal21",
+    "original_id": "21187585",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "3cd4ba13763ffd920d08e1dfae4b99c098f6b058ecc9c67284d8505e4db4dd54",
+    "claim_hash": "fcfea6c1d17658c2f3e1585379b41279b3ec0237680c95e6b39a713d59736bac"
+  },
+  {
+    "id": "xsum-val-095f354a16d9",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "30540914",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "f421de1c393be6a77a3f460765d221abb849b242fd0a0b98d7379b9081e3f770",
+    "claim_hash": "8da20580756ed0e69252583c5b3bca7e67ffdc0d34bc678e9334d7952a9946ce"
+  },
+  {
+    "id": "xsum-val-0a54fd1ca109",
+    "source": "xsum",
+    "source_dataset": "Goyal21",
+    "original_id": "35572815",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "34d5487cb5d8e8d9012b452d2bfea85c51bfc4d604fc66fbc0315f25d647e87d",
+    "claim_hash": "40c8e4d2b596c2b52c13a75735239698a0486c6e6176e0080ab47ec3bd3dc677"
+  },
+  {
+    "id": "xsum-val-0bd0ca6bf4c9",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "39535676",
+    "split": "dev",
+    "label": 0,
+    "doc_hash": "dff65c255ca57267ce773908bbf7294cc0cb7c4b648a0ff27dc2f014e67a6058",
+    "claim_hash": "2ff42b4ca7a63a3ae37abf47632dfa4c8856ca90873e3a88bba7145705099d8a"
+  },
+  {
+    "id": "cnndm-test-017d164bb70b",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "3a37aa1d9f97c3025078534e2d1884ee706d02c2",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "b688e6f45b30c273b012f1999ba53a1ff36ffdd72f638a0b109650c979697bd6",
+    "claim_hash": "d0bc8caac90d5aab052948412278a7971eb38467354e25c8dff8157272e0f23c"
+  },
+  {
+    "id": "cnndm-test-03e9802fd044",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "5fdd0e36b6c9197e92e17f86ae05092b6fcd0882",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "08d7d5ac89c779376c51e297730d624fa32b61d3cf066c16fd4a615a9597ecb6",
+    "claim_hash": "c5ae7e0cfeccd8f2ec4883de0bf99b0f9229ea0ca8fca69cb1812fcbbc911cfb"
+  },
+  {
+    "id": "cnndm-test-040278ab16ec",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "a37dda8b1c1ad8c8628c3b2a29a02656345bee28",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "0151a33adf3dbf1c40231a7014221804e2c8673957e6e1cb72b944712a3e50fb",
+    "claim_hash": "69e8aedcf03cf7138b99552e11a508e48673f174e23ecad673cea4581c94c937"
+  },
+  {
+    "id": "cnndm-test-042efacca90f",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "59808218684d137e372eb2f2f7489ea7c16b21ad",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "874747670432be704b8ddcec1a71ede8935c0ccdf52349e591a85193697e06ec",
+    "claim_hash": "180ddf4ff62c2c19a4b2ad55dd98ce303cd461ec36f79b44795a1eb5ffda5dec"
+  },
+  {
+    "id": "cnndm-test-0483142397aa",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "7627d9788973785a485e9df3e59002df3a68ad48",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "90bcb90e7ea48b1c2094fe188c5eb219c6980d5221ccbd6014e91c186fc85fba",
+    "claim_hash": "0c1316c5302708a44da3080116cfd416f456bdaeff3cc07f102a13bf3a2a4e45"
+  },
+  {
+    "id": "cnndm-test-0536211ec1f4",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "5a3d3b7a4ae2c36d206bfc289e43b8ec6cec1223",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "573a430e9dd795e78f64e4a43d56f6f453ae9f501961e793a864cd0084317e66",
+    "claim_hash": "8cc152c3c65e9e7bd5c2433c7a7bbd98ff3d392887272c6691543977bbd20aa3"
+  },
+  {
+    "id": "cnndm-test-059fc11cbd44",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "68883239a433eae74fcb1ecc747d6a14b78fff32",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "2ea5bb2459846c03ce5dbed150542e5fc99919739dc4d6a31c7c217af25b779a",
+    "claim_hash": "dad3b07ff0ab4cf40fe91b8068fffab4fcd0e03ed5ca795e1a495374cfe1c4f9"
+  },
+  {
+    "id": "cnndm-test-08b8d990774c",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "0ccc7d7223489e89d2b91271d2a0b1c4ac9c20e2",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "bd9c247cb4949b48a8ed878f082fc670c3480f51b6caff3d396a2e235fcb3f34",
+    "claim_hash": "5e90bb00f29bf281f68999ccb780692febcf08f2d2b844d8d9290d8aea3661a2"
+  },
+  {
+    "id": "cnndm-test-09f1718a50e2",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "0d5ac5032ecc8a55dd0587db0a8dbfeb221e065e",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "f86acd3a537afeea046092c9460bf1a649e01f5fb9bd7e22af9e4260149cdde2",
+    "claim_hash": "a988030b8ffb513551894cd2626a8ab85d5fc6ba50bc2d1672887b9c8dd34cfa"
+  },
+  {
+    "id": "cnndm-test-0b7e4ce31b42",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "58a9dbc76da984afd5cbaa5c9bc9b59b36c302ab",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "a312f172d14ebaef84de30d2184508e1a97ee160e98add537ae66dbe7c266908",
+    "claim_hash": "5f65fb50b2511200d76bf1d6abd52f8d402f93201f264fca11e84a2c6e13aff2"
+  },
+  {
+    "id": "cnndm-test-0b8bd17baa7e",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "2c517137535313d59466c7cc6c94cd46e98030e5",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "8683e1a9fc0e58f9391e2af66b48c2128f4f9e20a638ca3876082c93dde27eac",
+    "claim_hash": "aa143b3834e0ba9c242564bddf759461822954ae15582aab9f1d451b4c2c90e3"
+  },
+  {
+    "id": "cnndm-test-0c2bfce0efe6",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "52a0d8cde8a1cd919ff89a2e0f0bd86e9b8e3966",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "532546311880937dd221879d10a9c98999f2095fcb6679c7005370ba37bea0f2",
+    "claim_hash": "34ca63291567a89c1a36212fe729c625b2160fe49f15cef0ed4bb53534138023"
+  },
+  {
+    "id": "cnndm-test-0c4adfabd179",
+    "source": "cnndm",
+    "source_dataset": "Polytope",
+    "original_id": "b104-10",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "24a8fb0c9ed2bee9b40068fbeece50543f81381cba54a585393048638e84799a",
+    "claim_hash": "df945f7dd456a5ebf90d490fe5238eafaeae12803b0bd3afd68efdd1cf1a291f"
+  },
+  {
+    "id": "cnndm-test-0ce9b1d3c46b",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "30a965dfc60f77f99203474c0330df9c94932107",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "1f1939fa3cd6e4b00e54ca467613f4de9498372efe4ab5894da41a2b30397730",
+    "claim_hash": "5db018b06985a2498a726794acaf46cfef15c55a05a375e818f4de88b825ed54"
+  },
+  {
+    "id": "cnndm-test-108af71d8930",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "962da1370522ccf02d3c1c0410c874c7bffd1fbb",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "22b32242784419d26fa734800c85c6ed0f5dd18f23c1178322de969ac479d9dd",
+    "claim_hash": "c3ea782a8165ce4fe58ee915d5aa4baa34b62c93814f5a2f4df04dc9140f2c2e"
+  },
+  {
+    "id": "cnndm-test-10d018ff440f",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "159d71b012792c2948c8159fa46a5b1f959fdba2",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "c1d76cb0cc7a5c1f9556b417b2ae1ebd42b170dd47de2d654e025117cf542e49",
+    "claim_hash": "63103b4fa2a9c39abf7d3eb3bb0aad6281c3da76747292e1166b5adcae9207c6"
+  },
+  {
+    "id": "cnndm-test-114f8aeaea3f",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "8ececf760ca96748a4f75d7fa7c1e13092738fbf",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "fdcdc1108e8e3081659aaa69817d890e273768d1fa651dde3ac8dd90b0ac5fa8",
+    "claim_hash": "cf7f0c40de54b33fac27ea54e5f202065889b44aed3b6b16aca69860d4a91eaa"
+  },
+  {
+    "id": "cnndm-test-118a28dc451f",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "50f3f06b88fef68e3219e358c254e2e6860f9196",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "852e75751530944727151f8f1d86909819e09dae5d1799bf645099062fef7624",
+    "claim_hash": "646f5a9f059395b8dc03417bafa1bfa4da612102a789b6d11ec238dac8f7c60c"
+  },
+  {
+    "id": "cnndm-test-1195dbfc903c",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "ec35ca922f2f717d417c685c3b5f5c7f64ca4867",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "945055b8e229d50cadb632c1b4495eeb66b3319217e35f14f127d3dd0d1378a3",
+    "claim_hash": "6a144ee2c38b03c8c95ccbc0f0b4c2b723943c571cf60747490d214ffaf127c8"
+  },
+  {
+    "id": "cnndm-test-12ef94b62f96",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "f873cc92d02cd04d1b6164fd3659b3fa247cdf56",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "1a24d0b1fac988ae40f34d21fc69c09d84799e52c02020b4ccc3e7215c5014f2",
+    "claim_hash": "3e75dd3e54535f8f0ba04de0554fdaf44dce0f946a846e5d82fcd449c96e9f5f"
+  },
+  {
+    "id": "cnndm-test-131cd8e84ed5",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "922fabca7ffa692144a523dd8f0da21f2b3a32ec",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "5872fdd621f47ecedbe36d11664c821274462bef1832dd1a944a55328ad36a5e",
+    "claim_hash": "814ad0e141671ad18a3a0e381f40f5a6c1f806f8553aefa33d476e24a36add3f"
+  },
+  {
+    "id": "cnndm-test-15402c4c481d",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "61254109741e1db17ba31582d1c783d282e6bbf6",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "ea7eee157fabab433cfd16cc1e1a5bfcae64a86a8c634ba639e67d151e3cdd12",
+    "claim_hash": "7e40a96df95fba4afe9a70b32a4d12d180f6f2cad3aab5af1615d0739e2cf268"
+  },
+  {
+    "id": "cnndm-test-154e11c155fc",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "20aaaf9357b437f83ac7745f02b71d4e93d8753f",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "e1791d9dffda8d9295cc102af39916c65999748588f097c33c1b20583709f05d",
+    "claim_hash": "fa3b7d1680940c9dad96beb553bf50acaa150183616753377ada340a3b16c922"
+  },
+  {
+    "id": "cnndm-test-16d6115a61c9",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "132e50805378d42b2996fdd648d1da78c60d235d",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "5a6fa27799c785d4e5f9ef0dacee54d7479851007e299edbfb573ec46e7bfe77",
+    "claim_hash": "eba4fd9a482878ca1fc5bbfc86b1073201608827f16f641424e28e4d3b2bf55d"
+  },
+  {
+    "id": "cnndm-test-16f8e5546cc8",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "bdf2ee6d1aef4af9db69d92f5d05cd31b685e3b9",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "d1a475125d85dc75da9acb61fd2981efa7725f14aa93c4a110ec12280cd4ef7e",
+    "claim_hash": "c5a21902164da54b0c0c9ad6620ceee61572c159dc87a4117119538ad1fd9bd8"
+  },
+  {
+    "id": "cnndm-test-1a14a9f7764c",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "e75d20a454261ca9b2acd2bc128fa3f71261b91e",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "bfce770403b86231eabc6ec137d482c8709dbe69f560b756a804f0300bbd6ea9",
+    "claim_hash": "e85e2475ef62af8157a9e522b2b2de029fdffdc2a17c12aa3b120fba33edc527"
+  },
+  {
+    "id": "cnndm-test-246dbe185dc9",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "4a0ec7505bab2c710206074f7fe9b28d2cdcd1e4",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "a300c45fd2a78327ebc92c362b6b3162b9bb2088572d8f7ff15291c96e056485",
+    "claim_hash": "f6a06848e9d90fdc0717f27ba077817092d8f941fda03cb38f82e7cd0cbbf978"
+  },
+  {
+    "id": "cnndm-test-274fa09116f7",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "c2743d6a92cda5d790f1e6c4417c0c4f6728e5d5",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "a4f958917d269d927a6fca2de1a8ef3795a20376efb99232af99c9cfd4d3d432",
+    "claim_hash": "4d2c7e5ba4b0f632fec14a42a41ece510cc2bca5b0cc69c4270aebcebab6cb9b"
+  },
+  {
+    "id": "cnndm-test-305837053ea9",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "77e871352f0190cf0ebee34d9e8bfd192f8e2c93",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "8af653163dbdc92afc69c1d6e3add7cb91b5c39ef0799ce76031c8d718714e81",
+    "claim_hash": "0212b26116dee0d7484f52bba425d66ff73c18ec9b1c9aff2b3bff5bf0bddc2e"
+  },
+  {
+    "id": "cnndm-test-3551f96811c5",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "47681f33b383d3000a13cff5c5429771204619ed",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "4d7eed12a9bac65edc19b2ede4b25b527dcff3b69df6884434f16cb47578256a",
+    "claim_hash": "cbc393ef5056890697f8a2a39eec5d90832dcf3e940fe88e129c2eb604614fc0"
+  },
+  {
+    "id": "cnndm-test-38b8c7dc4a0a",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "d4bb596b9ba3439da21add9d7c8b86e026ad70d7",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "65bb949b24bd3b6dc7f201c69f9b3bc475dcd47cbe42cfb3ec744e2a83f47f6e",
+    "claim_hash": "9afabd37567d0dd61a603f810a2968444adfa2204c251162c2c1d4d1fcaab96d"
+  },
+  {
+    "id": "cnndm-test-3a89b0af1ba1",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "e1532b5d4b83d557c234758ba657ac9458b91d0b",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "c125b51e8d31342b23aebdb96a6ee7ea792000670572191e4526e374d6b3e08a",
+    "claim_hash": "2e909ca5c28ba1bc1f23316704b50e6434ffbe6358f3634aac3b255bdf0a3e24"
+  },
+  {
+    "id": "cnndm-test-432634f60e9e",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "476469ad322b867bebce7523324d060e97092a30",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "e690c31aba58a59f57cf7cb7e12ef5ce67150dac94b5e10c401bf2b459b93444",
+    "claim_hash": "9b337fe37d6b8bc16f4b440bf0d8ad503716f0eba7f3aa51fb1a8ea010acd92b"
+  },
+  {
+    "id": "cnndm-test-44cec1adae25",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "e3c40142ea9c8fa110577ae789f746fb485ce9f9",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "c259bf3a2ed5f8db42b0c19f25bc149b098c1fd84185bed8188b74aee5a9e35a",
+    "claim_hash": "96432c1d862b886977dfc45b0389b45af8f416dacd95678e0d05c196aa95fcf4"
+  },
+  {
+    "id": "cnndm-test-4ed90da93357",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "e0a5406bd964ee77d6af8079972138d3972179bb",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "28e9b775a5baac727f91bb82dd93c0c7ffb17871d6ef37c92e852302d02f600b",
+    "claim_hash": "0001a176bd536432a032a198b3f599f06c3d8294cc25248b4bb1808c1746b420"
+  },
+  {
+    "id": "cnndm-test-522439f11dca",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "84b727701a058446b864bb4c8cc77a113994580a",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "9087508b944eacbbbebd8ed027c86939819951216c3460d2d688c80c24e035b1",
+    "claim_hash": "a5227b50d916503f69ea32832b2b8cdbd6bbd3a5286850da7a47e95cfa0c7c32"
+  },
+  {
+    "id": "cnndm-test-57e29c64eab6",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "abd69dcc1c91c304762d59d93b87bdd6af794b6c",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "c09db46a49b3c56a89bf969617b0ceb1bddbd67e51fce8a67ceeda470bd9f128",
+    "claim_hash": "955af8f11d0ff74a79d40d3f497cf59e04a12d9c714e98723dae527dc9d3e391"
+  },
+  {
+    "id": "cnndm-test-58f4a3f7870c",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "23c3719e463500fa5c98de1e7fc61438e7f2d30a",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "4d3f825b6627b6d1aabfc37caa1615942e61d8f72bb4dd890ebc7fc59e9fd4af",
+    "claim_hash": "7f6090aa00a555af789261b991835b514fcdbd6cc6c3e83877166055217d0822"
+  },
+  {
+    "id": "cnndm-test-5b43c9b973a0",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "8c2071e749ae4dbbeb5cffe4c87abbd075fd98fd",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "f0a04e2c0ec9389c6793166d6e66ac59987b72f77ed54f5dbd4c93306159e81d",
+    "claim_hash": "72484042fdfc02ff3ff237ae6955ceff542675ba2d69394ec976cfeb3fd36d33"
+  },
+  {
+    "id": "cnndm-test-5f86468324eb",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "fb1117897822bddb6586aa283e4a67d82b507f3a",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "c154849ddb2febe09b33d99d8d5b889f742e7e62cf97982603fe300e5e8c6079",
+    "claim_hash": "60836ca3d1b9b3592569e843b7c4688933c69ab0b00b1fda7e589f8db54a9ce3"
+  },
+  {
+    "id": "cnndm-test-6005f55b5bd2",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "0246ddab6a44f81d1b3cfb6d8f3c156d1096158f",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "30003601404685982e20af13913c87b395c8957a8507a9f9a63b0b920f7ee9b8",
+    "claim_hash": "cd2f14264573a8fcffb54ad8f75f2416740acece9490371b34491e7329cecae3"
+  },
+  {
+    "id": "cnndm-test-6a19189df32e",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "08fb1e2da8ec7038a1be80ce41d614d46f243a9d",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "41bc8f90d8912928e7072a86f9a6773414356203f689d2c50811a4d7eaf9361f",
+    "claim_hash": "a940da3eb40404c1c08c9779c1f54064a799031bf4381c1fbcb73d3970940cd8"
+  },
+  {
+    "id": "cnndm-test-6d9a3363c7fc",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "5bc6298ee39eebe5d8f19e5f015c1180535b6100",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "9384f588dad67f6257673d1c7ad13dc6757f0c9f5a9afb0f636676976698ceb6",
+    "claim_hash": "13d62ae925990e2f6dba2ef66a77d24400fc57471133a3219be90eadf5a3251a"
+  },
+  {
+    "id": "cnndm-test-731aa97534a5",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "92b97b70b55eaf31be089e0420c76a1001e2451a",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "1d0f47ef30bc9b638866347cbd067335952748c5273b1cba811d09dfc98c2f49",
+    "claim_hash": "bab13b6a371e9e2e755b1abeda6fbbb26f493aecea92f3c6611d3af5804af157"
+  },
+  {
+    "id": "cnndm-test-7c382814a399",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "5098ad46a747258d1ff1d2d976929b3c01bcb5ab",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "6ded246121d3137182b24ffee9b31797b8d3ffe24a5dd2edebd5815aafefb089",
+    "claim_hash": "c570a6896bbdadfc42d1978f1859009818331e06bf5bae6f613e11a4d21444b7"
+  },
+  {
+    "id": "cnndm-test-7cb6604a03d2",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "99ede231cf3b04cf9f44bc63ca0b484621a37696",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "efb331ca7ef8339dac95c35692fb2ed161cbc2c46a0968edefb5520b8363db89",
+    "claim_hash": "c2cb85096c5c64471494a6a26d1cda9fdfc210cdc7d55591ed65d7448210f062"
+  },
+  {
+    "id": "cnndm-test-7f85e792e6a5",
+    "source": "cnndm",
+    "source_dataset": "CLIFF",
+    "original_id": "cebceb08d438f8445ae5626e7e9904ed1c286e39",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "09105caa9d0fc4caca242fb17d8654b2585cd5764c55c8451e216b583db6494c",
+    "claim_hash": "1caab6ecd24d5d41a01cf59a9bd58be04d5866ba4719f8666191a988d65d97b1"
+  },
+  {
+    "id": "cnndm-test-8cbcd1001003",
+    "source": "cnndm",
+    "source_dataset": "FRANK",
+    "original_id": "3bfe07e0cc57d601ab333fe30327ba0dc036298e",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "21176e00604702bf4157ed4155ec7266c70f4b00357d31970b1176e485462181",
+    "claim_hash": "7ceb5f22368576d53ab4bf7b5f16994aabacf650352a50b1badd25fc1eadbd5f"
+  },
+  {
+    "id": "xsum-test-011b021887e6",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35982080",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "b58bb33677bdd347b586a89f96171c18e37f610da96d846925d1da98493cfd1b",
+    "claim_hash": "f8097e0e3a10c34fae3f4cb9aa3c8c8918d2edc1b1fc086406403e302852778a"
+  },
+  {
+    "id": "xsum-test-012ecc4bf667",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35104859",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "8481ad3c23f78a1c034075d2ac5f87d972454c822e37f9000e3dc6d88fe92a19",
+    "claim_hash": "107364af82b0b4a79ee1fb5ea06c0a5906013c219562893a414128946603556b"
+  },
+  {
+    "id": "xsum-test-0187d175a000",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "29360284",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "73ec558f64beb7b1f0429da35d677b22f4ed34922e3230eb31933dd19648710a",
+    "claim_hash": "2f1d1fd4bae9901970f7ea9d3e5b09e38ae7e6b0dea509cdf056cb3d48f78096"
+  },
+  {
+    "id": "xsum-test-01c2fd059cc7",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "40764446",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "7e099e860b7c36647e108bf825639da466642bb52be461261706626b68389147",
+    "claim_hash": "e4ed69353714d376a66dcb54227eb81bc4a4aaec49c1148428046530f74281ee"
+  },
+  {
+    "id": "xsum-test-01c8a619e4e2",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "34148931",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "d3d6c372ac01ecf5208e838de3d7f50a089075370c77a26ed313820670d9ad0e",
+    "claim_hash": "587e0b223d441fe418ac36bb596a3caf6c189d6ed47ac57736d45f89398fea57"
+  },
+  {
+    "id": "xsum-test-022afabd538c",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "34490431",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "ba68e76dfa6fa0826c6aa4395f4b7c7e3149fa3ade2c88b940eb72a205fe8c08",
+    "claim_hash": "a87718270d95a8945c11028e301439bf8a404119823ee7c8aa1a02a81e53a561"
+  },
+  {
+    "id": "xsum-test-0292bac15f8f",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35842214",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "53fb0fcc0b2999b08c84f69e856cca6877d976bb8c5452a3f4943c0713120530",
+    "claim_hash": "6cca19dc2f7b40ac29e18aad866fc7d78325d9ea80dda423153c676de7084dd8"
+  },
+  {
+    "id": "xsum-test-02b4bb0dc426",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "33312430",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "1e7c1466d6acba4a3bdea40e262aa6ae96c597f6e91871ee884344fffd2b9a71",
+    "claim_hash": "1601caf9959646ffd004443b88f571eb8396b7bb879b960ca6adcb1d875d00b2"
+  },
+  {
+    "id": "xsum-test-02eed4cf9805",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "38468226",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "e31ce5c6f424d2df2109bc2137874da8f84420619f42dd406e8b5a109f0e2bd7",
+    "claim_hash": "07056eb228266cd9a03cc44ce41090d3d5c93e9a027cd9c19b064e9fd2d7bac6"
+  },
+  {
+    "id": "xsum-test-033947ae3cd4",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "36684643",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "e1c9e3fc5be3902eebfcf91a5ea0f383bf871058c5f3efcb2195a53f142faab5",
+    "claim_hash": "9d38b2f6e2ff9f2dc34db92bf2e090211de555a3469e8335493065f120d8e0e7"
+  },
+  {
+    "id": "xsum-test-03769d27182b",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "38618826",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "b0e44ede974f254c44e2392f3d8861f7169a76bd28c2ba8aa9cfe459a2954470",
+    "claim_hash": "5037c148c95fff4c3d5fe807fd706d25c6af7f1cb7cd4867695b9cdabba8736a"
+  },
+  {
+    "id": "xsum-test-03d1ba093805",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "37250267",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "aad97948ee4613d5a224c39674d5a86668c108ff2e8e587a0c2b9d73385e2645",
+    "claim_hash": "2b8c7f100b34d4e02895f2b89b377e154539ae10c6f281046b8edd02558e731f"
+  },
+  {
+    "id": "xsum-test-04516801a7ea",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "37929488",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "a8a52e5f5b90dd0e0866e62a46c6c9a80a569996d0f01260a424b0f50c5067b1",
+    "claim_hash": "bd550b20b73642a485d0cbc63e0416333ee1a2970052381509f80df02d088837"
+  },
+  {
+    "id": "xsum-test-048a75214093",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "38742702",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "0f9d6818e87628b70ba00bcb5612e02f3715a0be8c08330c90cd3cddd10352cd",
+    "claim_hash": "d67e77c6825f6260edba4a5f8f294134d9b8eddffbc552febf7cc0b7918ac7d9"
+  },
+  {
+    "id": "xsum-test-05203ec0e000",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "39017131",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "9038cea201a69cba9fd642500a5ead09ebe3cb40c57984922d3d70a34b084978",
+    "claim_hash": "3d79716b6e663ec5253eb93d1a84e882034f3eac0d75b886b8371092f6672b7d"
+  },
+  {
+    "id": "xsum-test-06d0c10fec37",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "39811870",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "221f2f90ce72e596519e55b8621119196b0a1cced27761997c876006ce4dd4e5",
+    "claim_hash": "ecc7f67afe92cf3e43fcc106c04a0324927a8c534ba5cdc83e440a07fef62a63"
+  },
+  {
+    "id": "xsum-test-072985a984e9",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "37863033",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "f95024e85b7ea4065d20014d00d9feca81bf35ccc34d5af20ea68af178feb1cc",
+    "claim_hash": "4908e3035897005611ef8630a3d6d6d77e2645f03b33b1e50c26f23150b1b4dc"
+  },
+  {
+    "id": "xsum-test-08219f48a15a",
+    "source": "xsum",
+    "source_dataset": "Goyal21",
+    "original_id": "31163329",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "f4bdf89442d1f7d7af155c975aa0f85c9fb22019c49ec28a838316de3a94f624",
+    "claim_hash": "2bef3890800fa43af1cc8a1d5c413343ae0dca0c7a81f9af2fb5b5e9fe43f248"
+  },
+  {
+    "id": "xsum-test-08b3f75c2a65",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "33578942",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "5f62f818bb34aa159c2a257097507b84c71b19cba39ae6237ba964203841114f",
+    "claim_hash": "65e76f8aa1b38c6152b3f50071b04e991943f27c8d455aa5c30caa2cf48430b0"
+  },
+  {
+    "id": "xsum-test-09385e007858",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35919863",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "d94aebc73266dd89dd512b2b533ac184b33adad04aa3d9198a47a918d100d0dc",
+    "claim_hash": "40c969977a38b22aa92fd4f3f1a853f493a7cc671cc1f61b3e67a6b7efda52b1"
+  },
+  {
+    "id": "xsum-test-096e59843d16",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "36664885",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "6ad3fa307463557860cec4ea6937610f10c9acb28d83d163570e12694a71b09a",
+    "claim_hash": "542591d91b11bcd6a35169bf40df69ab1097ba59a065f371e1d5de1bc8798248"
+  },
+  {
+    "id": "xsum-test-09c1f8c4fae7",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35761017",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "48b6a949df7812f624fa93832f249803244b9e321bff3578d6e6d8d8f72fceca",
+    "claim_hash": "75fa112a1ca5f95fd1ce4706cabf4e1004e7dc8dce094321c693111796399ae3"
+  },
+  {
+    "id": "xsum-test-09f2c8ea41af",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "20463078",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "2dc6640dfeed0f6db3c3611bcd8176f4927b7fbee64c52564395d1e1c0f50a4a",
+    "claim_hash": "5416125a83af44c5d2c3e1b8e86800b0d654869cdd255bfd85f9e0a21c2853e0"
+  },
+  {
+    "id": "xsum-test-09fa47fc0b12",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "34193568",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "a781c92d54e62f9496eb88d39d919d5d87ed2131de45864939ac70076e9b6ebf",
+    "claim_hash": "8371d6416a36a0cc21addf3c1e6b020291ed29240613f04d94a4d850074fbf29"
+  },
+  {
+    "id": "xsum-test-09ff5e09c1c0",
+    "source": "xsum",
+    "source_dataset": "Goyal21",
+    "original_id": "36072119",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "e4d747eeef36c2aaf10b94fea0cee49821bf0c72e5cafd2125d9e04b6e4bed48",
+    "claim_hash": "91489c8c485fb5f49ae0f0a2f15df73f91dd63a75f5167da6a6e2c2433946920"
+  },
+  {
+    "id": "xsum-test-0a2cf6c701fd",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "31920236",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "835dc19fcc2204dce6120033288aa5972a695859dfc57bc744bda15e7c908223",
+    "claim_hash": "d66acf3f0f76e7ccf583075396517ea1fa2380e72227643df03af6c9599b4b6b"
+  },
+  {
+    "id": "xsum-test-0abac49281bd",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35784749",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "fdbc1ed5bd2bd4f09b5eee24ee56c44c512aa718ee7ac5022a9582ddd050cc98",
+    "claim_hash": "56d9dd37064be0663ccecbb43bee5599c03c0fe7648027353c93d50c92040bdb"
+  },
+  {
+    "id": "xsum-test-0c7247fea041",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "32446508",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "6827492e09c42ebed9447db6e2ff8f656d9b1abbc0e3fbfb6b3f7b6e08ae696c",
+    "claim_hash": "1ed00038ffeeaa814c2cb277a2479fe9d32b852814cdea150084d3edfae56f8e"
+  },
+  {
+    "id": "xsum-test-0ce611bb388e",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "32527550",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "32f81b2ea8949a24a1413313cfb0f9b5cc9476f6d8356ff1a32e45b1c65fcb4b",
+    "claim_hash": "4d57a29c9eac0e284a4fefcd3f6b9ed6aadde0b83bd55bc260e7b5952ac226d3"
+  },
+  {
+    "id": "xsum-test-0cead15563a1",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "33303440",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "da5765f1ff45184fe29dc516d9f01f6cff41c09f48385ee8dca655f8aed9eed0",
+    "claim_hash": "cd7d153f52737daa173bfb924c4bb595f06efeb6fc903e48691ee17a9c047e00"
+  },
+  {
+    "id": "xsum-test-0d0314039f37",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "36437817",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "df05727a090496a89180bc7276d91c98a7982c0d346ef2b74388cd1c21ab973a",
+    "claim_hash": "da4db6e8bdd2a8ddb513325728afd3ac65467ee6bdc1bfec95f663ef738bf026"
+  },
+  {
+    "id": "xsum-test-0d061b0bb567",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "34956704",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "a7390e49d1b598e907f17c4957e8d330cdba7f9228541f8193c374889a538940",
+    "claim_hash": "681ca89878568e549e69ac02682e030c0bd34d4aebcae78a10519c79f7c013f3"
+  },
+  {
+    "id": "xsum-test-0d90a21e7300",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "34743526",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "7a805aff5190aa1fda4aa8b5bd7a53f3dc2f0eefce22018cf9daddbd08474739",
+    "claim_hash": "03fa88102ff9fec4960c77c72b81db3ffc2876656345397f6ed2762e596317bd"
+  },
+  {
+    "id": "xsum-test-0da5075c306d",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "35359543",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "f9b25974f6584f7f536e23cb65c750690a690b0e58657e5ba61c6e7dc5a5004e",
+    "claim_hash": "0aa63f895938fbb4a7e7eb9094e49d91a19deca29e69cba890512283d28fbfdf"
+  },
+  {
+    "id": "xsum-test-0e9eaa3199c7",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "38131741",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "56bdb95e94f41cbbf7f660af018782726de3f751fda49c5f08c853e979045e2b",
+    "claim_hash": "94f8db0e98621f2026209a79e69e753544ddf8563433cc33f5e10c0a4dc87837"
+  },
+  {
+    "id": "xsum-test-0eaa2aae1315",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "39600252",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "909bfb46d5186234cdf3202d6dbd7f528d485f88219cd1e9639593629ea5743f",
+    "claim_hash": "67712a87c1a5328baa4071173b732e2ad614a8ce20e1ccda22cf07f885c6a9bd"
+  },
+  {
+    "id": "xsum-test-0f3d7f17e8d5",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "38453986",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "f2714a5b232bc6de4ef3fed165298bbcdd42091b676899e4858dde248e21c0d1",
+    "claim_hash": "49d6f595936930decbdb012aae4f5d74e31ada7fe6e7b3ea305daaf504c116bd"
+  },
+  {
+    "id": "xsum-test-10478e5bba0b",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "34833842",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "0ff9ce6c8fc7952a5c900b670809fa01521d751444d1a87da5bf0fbf9f2c6e3d",
+    "claim_hash": "59662d19fa1da964605437f4f92aa27a5933efc070e590615b13509024f739f6"
+  },
+  {
+    "id": "xsum-test-11ee161b246a",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "38693675",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "b9c7811e4b13d0a61afdd1b38be1413d753cd0b6851bbc9c07c75df3f3df08c5",
+    "claim_hash": "010f49fa2dee3ae9917f5ec36b4e045ea8a6d5cba9ef40cdb04daa6c79ffc261"
+  },
+  {
+    "id": "xsum-test-12e680b79b9e",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "21460337",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "b4e6f248c2ef49c177de5d4b53505a93d5dd9521de80c1abe75aabfaeef697d7",
+    "claim_hash": "9def0e8e320e22741efb36630ea12e3ce3e8bb09361c1b58b3aeb0eba62a894e"
+  },
+  {
+    "id": "xsum-test-136f32e45106",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "38034979",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "76d40ca0e9e8ac0019a6e8f5ef9eb5c8b35fc87541f2b8c3888e1fb2a4251963",
+    "claim_hash": "4c8610957bc606489bb00e92a200da3b8ce512238afaa8e1f125f870e5df2922"
+  },
+  {
+    "id": "xsum-test-13ab8ea60b35",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "36060715",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "3e56e460d7e1caf34e51549b1b02cb571e1c26d1eba0e22a068208081ec54357",
+    "claim_hash": "257ba86fb39c0a8624b2fdf24ab5d4f85a657ce022d9eb31cf363888cb0bdec2"
+  },
+  {
+    "id": "xsum-test-13bbe3ad41f5",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "35803407",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "3cecd65c3666e5087a2567c74920b5be5f0085e1fa270d9698f4ae26e0f304a1",
+    "claim_hash": "d12dd3851a293fd8050723f6006e027d47fa15d2853210ee88506a54ffebd864"
+  },
+  {
+    "id": "xsum-test-13c3ce2a5a1a",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "38063377",
+    "split": "test",
+    "label": 0,
+    "doc_hash": "400862b040fd01376bcfe82fde172b898b594636b5c13b30be854f11baaaee76",
+    "claim_hash": "e4154e64003f8dee8b82927c4cf994aa8605628bb244480fa5f1181d408352b8"
+  },
+  {
+    "id": "xsum-test-146fb0286d1f",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "40875640",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "bc20c74cca2b13d4674f594af3e650b6dbc6add07cfbade88ec02afe15740432",
+    "claim_hash": "26b2e737cd0f9e7d74f99baed175844f1a59b9d91ad808c2261f0ae32c2af3c6"
+  },
+  {
+    "id": "xsum-test-15676801fa42",
+    "source": "xsum",
+    "source_dataset": "Cao22",
+    "original_id": "27424318",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "af7961a7fbc1eeca0b88a0a8499ce52caf04812f293e8f1973c0294b47090a79",
+    "claim_hash": "1ae8989c7cc64295bae07c4565e094e3746e9bc226e698bddfea57d82356f3ee"
+  },
+  {
+    "id": "xsum-test-15683a0330c2",
+    "source": "xsum",
+    "source_dataset": "Wang20",
+    "original_id": "21708464",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "7eb318a8ac899cc3a9ee9221940535239a68ee77c66fbec3f0abec3370dfd45b",
+    "claim_hash": "e4a2f85695946f1eb8ebed668d9a226172e70f98c3003679f2e7a3c6af127780"
+  },
+  {
+    "id": "xsum-test-159ddcb8549f",
+    "source": "xsum",
+    "source_dataset": "CLIFF",
+    "original_id": "13599161",
+    "split": "test",
+    "label": 1,
+    "doc_hash": "5726ba1546fa26ae1d85fac0653e88abcc2ed48a99c1f46c26bf74f3ed8fc099",
+    "claim_hash": "c0659b075864706dbbf0ab9af2e4d240f108adad2daa44be48d7289a776e7861"
+  }
+]

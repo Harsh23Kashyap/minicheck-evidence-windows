@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+papers/
+analysis/private-*
+results/private-*
+website/qa/
+*.log

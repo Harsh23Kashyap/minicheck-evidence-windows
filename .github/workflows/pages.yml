@@ -1,0 +1,39 @@
+name: Check and publish Evidence Windows
+on:
+  push:
+    branches: [main]
+    paths: ['website/**', 'results/**', 'scripts/**', 'tests/**', '*.md', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v6
+      - name: Check frozen sample and math
+        run: |
+          python3 - <<'PY'
+          import runpy
+          tests=runpy.run_path('tests/test_study.py')
+          for name,check in tests.items():
+              if name.startswith('test_'):
+                  check()
+          PY
+      - name: Independently check saved results
+        run: python3 scripts/check_results.py
+      - name: Build static workbench
+        run: python3 website/build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: website/dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

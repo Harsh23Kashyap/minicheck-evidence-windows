@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A local MiniCheck evidence-window study on original AggreFact data"
+    />
+    <title>Evidence Windows · MiniCheck study</title>
+    <link
+      rel="preload"
+      href="./fonts/libre-franklin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style>
+      /* STYLE */
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#workbench">Skip to evidence workbench</a>
+    <main id="ui-content">
+      <header class="wrap masthead">
+        <a class="wordmark" href="#"
+          >Evidence Windows<span>MiniCheck study</span></a
+        >
+        <nav aria-label="Main">
+          <a href="#workbench">Inspect a claim</a><a href="#results">Results</a
+          ><a href="#method">Method</a
+          ><button id="motion" aria-pressed="false">Pause motion</button
+          ><button id="theme">Dark theme</button>
+        </nav>
+      </header>
+      <section class="wrap hero">
+        <div>
+          <p class="eyebrow">Evidence, divided</p>
+          <p class="run-status"><!-- RUN_STATUS --></p>
+          <h1>How much context does a claim need?</h1>
+          <p class="lead">
+            A local MiniCheck experiment on real, labelled summaries. Compare
+            its original evidence chunks with smaller windows and a simple change: score neighboring evidence together.
+          </p>
+          <a class="primary" href="#workbench"
+            >Inspect the evidence
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14m-5-5 5 5-5 5" /></svg
+          ></a>
+          <p class="byline">
+            By Harsh Kashyap, following
+            <a href="https://aclanthology.org/2024.emnlp-main.499/"
+              >Tang, Laban and Durrett’s MiniCheck</a
+            >
+          </p>
+        </div>
+        <figure class="desk">
+          <div class="scene-top">
+            <span>One document, three views</span
+            ><button
+              id="replay"
+              aria-label="Replay evidence-window explanation"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 10a8 8 0 1 1 1 9M4 4v6h6" />
+              </svg>
+            </button>
+          </div>
+          <svg
+            viewBox="0 0 620 390"
+            role="img"
+            aria-label="A document is split into smaller windows. Adjacent windows are also checked together. This explains the method, not a model prediction."
+          >
+            <defs>
+              <pattern
+                id="ruled"
+                width="20"
+                height="18"
+                patternUnits="userSpaceOnUse"
+              >
+                <path d="M0 17h20" stroke="#cbc5c0" stroke-width=".6" />
+              </pattern>
+            </defs>
+            <path d="M120 180h100m140 0h90" class="trace" />
+            <g>
+              <rect
+                x="20"
+                y="50"
+                width="145"
+                height="260"
+                rx="8"
+                fill="#fff"
+                stroke="#b4aaa3"
+              />
+              <rect x="40" y="98" width="105" height="180" fill="url(#ruled)" />
+              <text x="40" y="82">Source</text>
+            </g>
+            <g>
+              <rect
+                class="strip"
+                x="220"
+                y="55"
+                width="150"
+                height="76"
+                rx="5"
+              />
+              <rect
+                class="strip"
+                x="220"
+                y="150"
+                width="150"
+                height="76"
+                rx="5"
+              />
+              <rect
+                class="strip"
+                x="220"
+                y="245"
+                width="150"
+                height="76"
+                rx="5"
+              />
+              <path
+                d="M240 82h110m-110 16h95m-95 79h110m-110 16h83m-83 78h110m-110 16h95"
+                stroke="#9b8f86"
+              />
+              <text x="220" y="353">180-word windows</text>
+            </g>
+            <g>
+              <rect
+                x="425"
+                y="100"
+                width="175"
+                height="177"
+                rx="8"
+                fill="#f0e5dd"
+                stroke="#9e7361"
+              />
+              <path
+                d="M445 135h132m-132 18h110m-110 18h125m-125 36h132m-132 18h96m-96 18h125"
+                stroke="#a18172"
+              />
+              <path d="M445 188h132" stroke="#a54033" stroke-dasharray="4 4" />
+              <text x="445" y="86">Neighbor pair</text>
+              <text x="445" y="307">More shared context</text>
+            </g>
+            <circle class="parcel" cx="174" cy="180" r="5" fill="#a54033" />
+          </svg>
+          <figcaption>
+            Fixed model. Different evidence boundaries. Each view is scored
+            separately; the experiment keeps both fixes and regressions.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="wrap status" aria-label="Study status">
+        <!-- STATUS -->
+      </section>
+      <section class="wrap section" id="workbench">
+        <div class="section-heading">
+          <h2>Open the evidence</h2>
+          <p>
+            Select a sampled claim. The score asks whether this source supports
+            it, not whether the statement is universally true.
+          </p>
+        </div>
+        <div class="bench-controls">
+          <label
+            >Find a claim<input
+              id="search"
+              type="search"
+              placeholder="Claim text or ID" /></label
+          ><label
+            >Source<select id="source">
+              <option value="all">Both collections</option>
+              <option value="cnndm">CNN / Daily Mail</option>
+              <option value="xsum">XSum</option>
+            </select></label
+          ><label
+            >Sample<select id="split">
+              <option value="test">Held-out diagnostic test</option>
+              <option value="dev">Threshold development</option>
+            </select></label
+          >
+        </div>
+        <div class="bench">
+          <aside aria-label="Sampled claims">
+            <p id="case-count"></p>
+            <div id="case-list" class="case-list"></div>
+          </aside>
+          <article id="case-detail" aria-labelledby="claim-heading"></article>
+        </div>
+        <p class="caption">
+          Short attributed excerpts help inspect each case. Full source
+          documents are not redistributed. This page replays saved inference; no
+          model runs in your browser.
+        </p>
+      </section>
+      <section id="results" class="wrap section">
+        <div class="section-heading">
+          <h2>What changed?</h2>
+          <p>
+            One checkpoint, three evidence policies. Thresholds are selected on
+            development documents and then frozen.
+          </p>
+        </div>
+        <!-- RESULTS -->
+        <details>
+          <summary>Read metrics and sampling limits</summary>
+          <p>
+            Balanced accuracy averages supported and unsupported recall. This
+            sample deliberately balances labels and sources; it cannot estimate
+            natural error prevalence. A higher score on 96 test examples does
+            not establish a general improvement or safety guarantee.
+          </p>
+        </details>
+      </section>
+      <section id="method" class="wrap section method">
+        <div>
+          <h2>A small experiment<br />with an explicit boundary</h2>
+          <p>
+            The unified LLM-AggreFact download remained gated during setup. This
+            run uses the original authors’ separately public AggreFact SOTA
+            release, with source-balanced and document-disjoint development/test
+            samples.
+          </p>
+          <p>
+            It evaluates frozen checkpoint inference, not model training, the
+            entire paper benchmark, or the paper’s GPU/API cost comparison.
+          </p>
+        </div>
+        <div>
+          <details>
+            <summary>What each policy changes</summary>
+            <p>
+              Original: sentence-aligned chunks of about 500 whitespace words,
+              maximum support. Small windows: 180-word chunks. Neighbor repair:
+              those windows plus each adjacent pair, maximum support. No gold
+              label chooses a window.
+            </p>
+          </details>
+          <details>
+            <summary>What was read and pinned</summary>
+            <p>
+              The full 30-page MiniCheck paper, including appendices and
+              prompts, and relevant released inference/evaluation code.
+              Revisions are recorded in Sources.
+            </p>
+          </details>
+          <details>
+            <summary>Reproduce and inspect</summary>
+            <div class="code-block">
+              <pre><code>uv sync --frozen
+uv run python scripts/study.py run
+uv run python scripts/check_results.py
+uv run pytest -q
+uv run python website/build.py</code></pre>
+              <button data-copy-code>Copy</button>
+            </div>
+            <p>
+              The checkpoint and source data must be downloaded separately. Read
+              the protocol before regenerating a frozen run.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="wrap section">
+        <h2>Code, protocol and saved decisions</h2>
+        <div class="downloads">
+          <a href="https://github.com/Harsh23Kashyap/minicheck-evidence-windows"
+            >Research repository<span>Implementation and reproduction</span></a
+          ><a href="./downloads/protocol.md"
+            >Frozen protocol<span>Data and controls</span></a
+          ><a href="./downloads/findings.md"
+            >Findings and limits<span
+              >Measured outcomes, including failures</span
+            ></a
+          ><a href="./downloads/study.json"
+            >Saved predictions<span>IDs, labels and scores</span></a
+          ><a href="./downloads/sources.md"
+            >Sources and revisions<span>Paper, code, model and data</span></a
+          >
+        </div>
+      </section>
+      <footer class="wrap footer">
+        <p>
+          Harsh Kashyap · Independent study with Codex assistance<br />No NYU
+          affiliation or endorsement implied
+        </p>
+        <a
+          href="mailto:harsh.kashyap2001@gmail.com?subject=MiniCheck%20evidence%20study"
+          >Discuss a small research task</a
+        >
+      </footer>
+    </main>
+    <script id="study-data" type="application/json">
+      /* DATA */
+    </script>
+    <script src="./app.js?v=VERSION" defer></script>
+    <!-- EDITOR -->
+  </body>
+</html>

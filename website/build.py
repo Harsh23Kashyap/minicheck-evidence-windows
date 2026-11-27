@@ -33,7 +33,7 @@ if research.exists():
     names = {
         "baseline": "Original chunks",
         "windows": "Small windows",
-        "neighbors": "Neighbor repair",
+        "neighbors": "Neighbor pairs",
     }
     bars = []
     rows = []
@@ -54,6 +54,15 @@ if research.exists():
         + '</svg><table class="results-table"><caption>Held-out diagnostic test, thresholds selected on development</caption><thead><tr><th scope="col">Policy</th><th scope="col">Balanced accuracy</th><th scope="col">Unsupported recall</th><th scope="col">Supported recall</th></tr></thead><tbody>'
         + "".join(rows)
         + "</tbody></table></div>"
+    )
+    comparison = data["comparisons"]["neighbors"]
+    delta = (
+        data["methods"]["neighbors"]["test"]["balanced_accuracy"]
+        - data["methods"]["baseline"]["test"]["balanced_accuracy"]
+    )
+    results = (
+        f'<p class="result-verdict">Neighbor pairs changed test balanced accuracy by {delta * 100:+.1f} percentage points versus original chunks: {len(comparison["fixed"])} fix and {len(comparison["regressed"])} regressions. This small sample does not establish an improvement.</p>'
+        + results
     )
     test = [row for row in data["rows"] if row["split"] == "test"]
     points = []

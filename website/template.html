@@ -198,7 +198,7 @@
         <div class="bench">
           <aside aria-label="Sampled claims">
             <p id="case-count"></p>
-            <div id="case-list" class="case-list"></div>
+            <ul id="case-list" class="case-list"></ul>
           </aside>
           <article id="case-detail" aria-labelledby="claim-heading"></article>
         </div>
@@ -246,7 +246,7 @@
             <summary>What each policy changes</summary>
             <p>
               Original: sentence-aligned chunks of about 500 whitespace words,
-              maximum support. Small windows: 180-word chunks. Neighbor repair:
+              maximum support. Small windows: 180-word chunks. Neighbor pairs:
               those windows plus each adjacent pair, maximum support. No gold
               label chooses a window.
             </p>

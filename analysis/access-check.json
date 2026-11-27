@@ -1,0 +1,9 @@
+{
+  "checked_at_utc": "2026-11-27T21:28:34.154169+00:00",
+  "repository": "lytang/LLM-AggreFact",
+  "revision": "981dfd0bd8e58e7238a9ab92b2e6ea44bce918e4",
+  "path": "data/test-00000-of-00001.parquet",
+  "status": "unavailable",
+  "http_status": 403,
+  "error_type": "GatedRepoError"
+}

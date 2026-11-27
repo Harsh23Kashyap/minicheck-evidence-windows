@@ -1,6 +1,6 @@
 # Evidence Windows review record
 
-28 November 2026. Current build is an inference-pending prototype until results/study.json exists. Root browser audit and performance are separate and still pending; no accessibility score or qualitative grade is invented here.
+28 November 2026. Current build uses the completed 160-case inference run and independently checked results/study.json. Root browser audit and performance are separate and still pending; no accessibility score or qualitative grade is invented here.
 
 ## Applied design work
 
@@ -14,4 +14,6 @@ Standalone Unslop credit: Damir Sokolovsky (@heydamir), https://github.com/heyda
 
 ## Required final checks
 
-After actual inference: root captures desktop/tablet/phone and 200% text, interacts with every unique control, reviews light/dark and speech/tree/keyboard coverage separately, runs settled-color axe and hosted performance, fixes blockers and records limitations. Clipboard contents, print output and actual VoiceOver speech must not be marked passed without observation.
+The requested UI Skills CLI was also used through `npx --yes ui-skills@0.2.4`: routing, categories and the narrow `ibelick/fixing-accessibility` and `ibelick/fixing-motion-performance` guides. Source review added native claim-list semantics without shrinking rows, retained native form and dialog controls, labelled illustrations and explicit selected/pressed states. Motion uses a finite transform-only WAAPI effect with replay/pause and reduced-motion support; no scroll handler, animation frame loop or animated layout/blur is used. This code review does not substitute for root's rendered checks or an observed screen-reader session.
+
+Root now needs to capture desktop/tablet/phone and 200% text, interacts with every unique control, reviews light/dark and speech/tree/keyboard coverage separately, runs settled-color axe and hosted performance, fixes blockers and records limitations. Clipboard contents, print output and actual VoiceOver speech must not be marked passed without observation.

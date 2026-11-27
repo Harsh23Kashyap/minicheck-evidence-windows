@@ -8,3 +8,5 @@ analysis/private-*
 results/private-*
 website/qa/
 *.log
+website/dist/
+.DS_Store

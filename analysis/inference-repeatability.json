@@ -1,0 +1,6 @@
+{
+  "cases": 2,
+  "per_policy_window_records": 25,
+  "max_absolute_probability_difference": 0.0,
+  "scope": "Repeated two development cases only; not numerical parity with another device or library version"
+}

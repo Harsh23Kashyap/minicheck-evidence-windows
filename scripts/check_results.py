@@ -54,6 +54,9 @@ def verify(data):
     test = [row for row in rows if row["split"] == "test"]
     assert len(dev) == 64 and len(test) == 96
     assert {r["doc_hash"] for r in dev}.isdisjoint({r["doc_hash"] for r in test})
+    assert {(r["source"], r["original_id"]) for r in dev}.isdisjoint(
+        {(r["source"], r["original_id"]) for r in test}
+    )
     for row in rows:
         for key, value in expected_ids[row["id"]].items():
             assert row[key] == value, (row["id"], key)

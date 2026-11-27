@@ -1,6 +1,8 @@
 # Evidence Windows
 
-A bounded MiniCheck inference study: does reconnecting neighboring evidence windows change support decisions? Uses the original authors' public AggreFact SOTA source, not the gated full LLM-AggreFact benchmark. Current inference status and measured outcomes are in FINDINGS.md when the run completes. Until then no model-quality result is claimed.
+A bounded MiniCheck inference study: does reconnecting neighboring evidence windows change support decisions? All 160 sampled cases were scored locally with a pinned checkpoint. On 96 held-out diagnostic cases, original chunks reached 70.83% balanced accuracy, small windows 66.67%, and neighboring pairs 68.75%. The extension did not beat the original policy: one fix and three regressions. [Findings](FINDINGS.md) retain the negative result, uncertainty and runtime/loader limits.
+
+This uses the original authors' public AggreFact SOTA source, not the gated full LLM-AggreFact benchmark. It audits frozen checkpoint inference and a window-policy extension; it does not reproduce model training or the paper's reported cost/score.
 
 The frozen protocol compares default 500-word maximum-support chunks, 180-word windows and neighboring-window pairs. Sixty-four development documents select thresholds; 96 disjoint diagnostic test documents evaluate them. This label-balanced sample cannot estimate real-world error prevalence. The checkpoint weights stay frozen.
 

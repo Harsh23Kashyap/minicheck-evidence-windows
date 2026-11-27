@@ -36,6 +36,7 @@ html {
 }
 body {
   margin: 0;
+  padding-bottom: 80px;
   background: var(--paper);
   color: var(--ink);
   font:
@@ -325,6 +326,12 @@ button:disabled {
 .results-secondary {
   margin-top: 40px;
 }
+.result-verdict {
+  border-left: 3px solid var(--accent);
+  padding: 16px 24px;
+  background: var(--surface);
+  max-width: 85ch;
+}
 .results-secondary h3 {
   margin-bottom: 16px;
 }
@@ -347,6 +354,8 @@ button:disabled {
   margin-bottom: 16px;
 }
 .case-list {
+  list-style: none;
+  margin: 0;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -355,8 +364,11 @@ button:disabled {
   padding: 4px;
   scrollbar-gutter: stable;
 }
-.case-list button {
+.case-list li {
   flex: 0 0 auto;
+}
+.case-list button {
+  width: 100%;
   text-align: left;
   min-width: 0;
   overflow-wrap: anywhere;
@@ -740,6 +752,7 @@ details p {
   body {
     background: white;
     color: #26332e;
+    padding-bottom: 0;
   }
 }
 

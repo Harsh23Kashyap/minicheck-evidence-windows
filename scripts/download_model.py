@@ -50,7 +50,9 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
     futures = [pool.submit(fetch, i) for i in range(total) if i not in completed]
     for f in concurrent.futures.as_completed(futures):
         completed.add(f.result())
-        record.write_text(json.dumps(sorted(completed)))
+        temporary = record.with_suffix(".tmp")
+        temporary.write_text(json.dumps(sorted(completed)))
+        temporary.replace(record)
         if len(completed) % 16 == 0:
             print(
                 f"{len(completed)}/{total} ranges; {time.monotonic() - started:.1f}s",
@@ -61,7 +63,8 @@ h = hashlib.sha256()
 with out.open("rb") as f:
     while b := f.read(8 * 1024 * 1024):
         h.update(b)
-assert h.hexdigest() == SHA, "Checkpoint digest mismatch"
+if h.hexdigest() != SHA:
+    raise ValueError("Checkpoint digest mismatch")
 (out.parent / "verified.json").write_text(
     json.dumps(
         {

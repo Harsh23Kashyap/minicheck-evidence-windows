@@ -28,8 +28,22 @@
     method = "baseline",
     review = "all",
     paused = false,
+    sceneVisible = true,
     animation;
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const sceneObserver = new IntersectionObserver(
+    ([entry]) => {
+      sceneVisible = entry.isIntersecting;
+      if (!sceneVisible) animation?.pause();
+      else if (!paused && !reduced.matches && animation?.playState === "paused")
+        animation.play();
+    },
+    { threshold: 0.15 },
+  );
+  function observeScene() {
+    sceneObserver.disconnect();
+    sceneObserver.observe(document.querySelector(".desk"));
+  }
   function rows() {
     const term = $("search").value.trim().toLowerCase(),
       source = $("source").value,
@@ -53,7 +67,7 @@
       ? visible
           .map(
             (r) =>
-              '<button data-case="' +
+              '<li><button data-case="' +
               r.id +
               '" aria-current="' +
               (r.id === selected) +
@@ -61,10 +75,12 @@
               escape(r.source.toUpperCase() + " / " + r.source_dataset) +
               "</small><strong>" +
               escape(r.claim_excerpt) +
-              "</strong></button>",
+              "</strong></button></li>",
           )
           .join("")
-      : "<p>No claims match. Clear the search or choose another source.</p>";
+      : review === "changes"
+        ? "<li>No decision-change cases in this selection. Choose all sampled claims to inspect the other saved decisions.</li>"
+        : "<li>No claims match. Clear the search or choose another source.</li>";
   }
   function renderDetail() {
     const row = data.rows.find((r) => r.id === selected);
@@ -212,7 +228,8 @@
       $("motion").textContent = paused ? "Enable motion" : "Pause motion";
       $("motion").setAttribute("aria-pressed", String(paused));
       if (paused) animation?.pause();
-      else if (animation?.playState === "paused") animation.play();
+      else if (sceneVisible && animation?.playState === "paused")
+        animation.play();
     }
     const copy = event.target.closest("[data-copy-code]");
     if (copy) {
@@ -244,6 +261,8 @@
         : "Pause motion";
     $("motion").disabled = reduced.matches;
     $("motion").setAttribute("aria-pressed", String(paused));
+    replay();
+    observeScene();
   });
   document.addEventListener("ui-font-scale", adaptScale);
   new MutationObserver(adaptScale).observe(document.documentElement, {
@@ -270,4 +289,5 @@
   render();
   adaptScale();
   replay();
+  observeScene();
 })();

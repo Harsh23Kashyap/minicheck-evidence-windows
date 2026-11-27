@@ -1359,7 +1359,7 @@
             font-weight: 600;
             cursor: pointer;
             background: transparent;
-            color: #6c7086;
+            color: #a6adc8;
           "
         >
           Styles
@@ -1959,14 +1959,20 @@
     updateLineNumbers();
   }
   function updateEditorTabs() {
+    document
+      .getElementById("tab-content")
+      .setAttribute("aria-pressed", String(editorTab === "content"));
+    document
+      .getElementById("tab-styles")
+      .setAttribute("aria-pressed", String(editorTab === "styles"));
     document.getElementById("tab-content").style.background =
       editorTab === "content" ? "rgba(255,255,255,0.1)" : "transparent";
     document.getElementById("tab-content").style.color =
-      editorTab === "content" ? "#CDD6F4" : "#6C7086";
+      editorTab === "content" ? "#CDD6F4" : "#A6ADC8";
     document.getElementById("tab-styles").style.background =
       editorTab === "styles" ? "rgba(255,255,255,0.1)" : "transparent";
     document.getElementById("tab-styles").style.color =
-      editorTab === "styles" ? "#CDD6F4" : "#6C7086";
+      editorTab === "styles" ? "#CDD6F4" : "#A6ADC8";
   }
   function updateLineNumbers() {
     const area = document.getElementById("editor-area");

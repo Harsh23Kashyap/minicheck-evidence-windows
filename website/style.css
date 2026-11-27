@@ -607,6 +607,10 @@ details p {
   max-height: 65vh;
   overflow: auto;
 }
+#ui-edit-bar label,
+#ui-edit-bar label span {
+  color: #30323a !important;
+}
 #ui-editor-modal {
   width: 100vw;
   max-width: none;

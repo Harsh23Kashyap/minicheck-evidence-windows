@@ -139,7 +139,7 @@
         descriptions[method] +
         ". " +
         (pred === Boolean(row.label) ? "Agrees with" : "Disagrees with") +
-        ' the benchmark label.</p><div class="window-list" aria-label="Saved scores by evidence window">';
+        ' the benchmark label.</p><div class="window-list" role="group" aria-label="Saved scores by evidence window">';
       row.windows[method].forEach((window, index) => {
         html +=
           '<div class="window-row"><span>' +

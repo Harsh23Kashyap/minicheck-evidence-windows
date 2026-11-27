@@ -68,3 +68,5 @@ Writing/code cleanup preserved the negative outcome, gated-source amendment, unc
 Standalone Unslop credit: Damir Sokolovsky (@heydamir), https://github.com/heydamir/unslop, CC BY 4.0, source commit 620163eedb3529d9cd23a3994ed8d287d06f760d.
 
 Files reviewed: template.html, style.css, app.js, editor.html, build.py, cases.json, UI-SPEC.md, the saved results and protocol. Screenshot/axe fixtures stay ignored.
+
+A follow-up editor repair gives the app stylesheet the stable ID `ui-page-styles`. All style snapshots, source edits and downloaded style extraction now address that ID, so extension-injected style tags cannot be selected accidentally. A real Chrome test opened Source → Styles, applied a temporary body outline, observed the computed 3px outline on the app, and cancelled the edit; cancellation restored the original styling. The downloaded HTML also retains the stylesheet ID. The utility padding and nonshrinking SVG repairs remain in place.

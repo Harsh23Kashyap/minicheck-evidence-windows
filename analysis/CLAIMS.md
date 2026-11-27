@@ -11,6 +11,6 @@ The status of each statement is separate from publication and outreach status.
 | Adding neighboring windows improves held-out decisions. | Neighbor-addition contrast, paired fixes/regressions and interval will be reported. | Measured negative versus original chunks: −2.08 pp, one fix/three regressions; interval includes zero. |
 | A maximum-scoring window explains why the model is correct. | No human evidence-span annotations are available. | Unsupported; do not claim. |
 | This reproduces the full paper's training, benchmark score or cost ratio. | Frozen inference on a selected original AggreFact component only. | Outside scope; do not claim. |
-| The website is a useful saved-result annotation application. | Search, source/split filters, policy selection and decision-change queue; browser QA pending. | Actual saved-result application builds; final interaction/a11y/performance review pending. |
-| A public repository or hosted site is available. | Remote and HTTP proof will be recorded after publication. | Not yet published. |
+| The website is a useful saved-result annotation application. | Search, source/split filters, policy selection and decision-change queue; browser QA pending. | Hosted application checked in Chrome and root IAB; zero axe violations in three states; dated PSI and manual limits recorded. |
+| A public repository or hosted site is available. | Remote and HTTP proof will be recorded after publication. | Published to the public minicheck-evidence-windows repository and GitHub Pages; CI proof recorded separately. |
 | A professor has reviewed, endorsed or replied to the study. | No correspondence evidence is part of this package. | Not claimed. |

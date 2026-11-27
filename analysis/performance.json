@@ -1,0 +1,32 @@
+{
+  "report_url": "https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-minicheck-evidence-windows/24utxdxfkvhli7k7228if1?form_factor=mobile",
+  "captured_local": "2026-11-28 03:26 IST",
+  "tested_commit": "1f85276ddeeb5eeb06d6942c427fd305c02500c1",
+  "lighthouse": "13.6.0",
+  "field_data": false,
+  "mobile": {
+    "performance": 97,
+    "accessibility": 100,
+    "best_practices": 100,
+    "seo": 100,
+    "fcp_seconds": 1.6,
+    "lcp_seconds": 1.6,
+    "tbt_ms": 0,
+    "cls": 0,
+    "speed_index_seconds": 4.1
+  },
+  "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best_practices": 100,
+    "seo": 100,
+    "fcp_seconds": 0.4,
+    "lcp_seconds": 0.4,
+    "tbt_ms": 0,
+    "cls": 0.004,
+    "speed_index_seconds": 0.6
+  },
+  "remaining_insights": [
+    "GitHub Pages cache lifetime, estimated31KiB"
+  ]
+}

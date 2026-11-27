@@ -1,0 +1,52 @@
+{
+  "checked_at_utc": "2026-11-27T22:02:46.371325+00:00",
+  "axe": {
+    "version": "4.10.3",
+    "scope": "document; no explicit exclusions",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21aa",
+      "wcag22aa",
+      "best-practice"
+    ],
+    "light": {
+      "violations": 0,
+      "passes": 50,
+      "svg_contrast_manual_nodes": 21
+    },
+    "dark": {
+      "violations": 0,
+      "passes": 50,
+      "svg_contrast_manual_nodes": 21
+    },
+    "source_dialog": {
+      "violations": 0,
+      "passes": 21,
+      "incomplete": 0
+    }
+  },
+  "ui_pillars": {
+    "copy": 3,
+    "visuals": 3,
+    "color": 3,
+    "typography": 3,
+    "spacing": 4,
+    "experience": 3,
+    "total": 19,
+    "out_of": 24
+  },
+  "not_claimed": [
+    "VoiceOver speech",
+    "clipboard contents",
+    "print output",
+    "all text-formatting submenus"
+  ],
+  "viewports": {
+    "desktop_hosted_chrome": "observed",
+    "phone_width_css_px": 390,
+    "phone_200_percent_document_width_css_px": 390,
+    "tablet_width_css_px": 768,
+    "tablet_document_width_css_px": 768
+  }
+}

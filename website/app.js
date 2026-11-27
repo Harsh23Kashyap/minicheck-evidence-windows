@@ -101,7 +101,9 @@
       escape(row.id) +
       "</span><span>Benchmark label: " +
       (row.label ? "supported" : "unsupported") +
-      '</span></div><h3 class="claim" id="claim-heading">' +
+      "</span><span>" +
+      escape(row.source_dataset + " · source ID " + row.original_id) +
+      '</span><a href="https://github.com/Liyan06/AggreFact/blob/f0654b245232cd724d5caa5db4950abfb12d795e/data/aggre_fact_sota.csv">Original benchmark release</a></div><p class="claim-caption">Claim excerpt · Full summary was scored.</p><h3 class="claim" id="claim-heading">' +
       escape(row.claim_excerpt) +
       '</h3><div class="source-excerpt"><p>' +
       (evidence

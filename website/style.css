@@ -405,6 +405,11 @@ button:disabled {
   padding-left: 24px;
   max-width: 65ch;
 }
+.claim-caption {
+  font-size: calc(13px * var(--font-scale));
+  color: var(--muted);
+  margin-bottom: 8px;
+}
 .source-excerpt {
   margin-top: 24px;
   background: var(--surface);

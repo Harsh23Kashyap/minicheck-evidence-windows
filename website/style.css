@@ -616,6 +616,16 @@ details p {
   padding: 0;
   border: 0;
 }
+#ui-editor-modal > div > div:first-child {
+  flex-wrap: wrap;
+  gap: 8px;
+  flex-shrink: 0;
+}
+#ui-editor-modal > div > div:first-child > div {
+  flex-wrap: wrap;
+  min-width: 0;
+  gap: 8px;
+}
 #ui-edit-bar > div:first-child,
 #ui-edit-bar > div:first-child > div {
   flex-wrap: wrap;

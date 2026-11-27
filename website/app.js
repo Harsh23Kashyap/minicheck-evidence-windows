@@ -79,8 +79,8 @@
           )
           .join("")
       : review === "changes"
-        ? "<li>No decision-change cases in this selection. Choose all sampled claims to inspect the other saved decisions.</li>"
-        : "<li>No claims match. Clear the search or choose another source.</li>";
+        ? '<li>No decision-change cases match these filters. Reset filters to show all held-out claims.<button id="reset-filters">Reset filters</button></li>'
+        : '<li>No claims match these filters. Reset filters to show all held-out claims.<button id="reset-filters">Reset filters</button></li>';
   }
   function renderDetail() {
     const row = data.rows.find((r) => r.id === selected);
@@ -196,6 +196,14 @@
       event.target.closest("#ui-content")
     )
       return;
+    if (event.target.closest("#reset-filters")) {
+      $("search").value = "";
+      $("source").value = "all";
+      $("split").value = "test";
+      review = "all";
+      render();
+      $("search").focus();
+    }
     const row = event.target.closest("[data-case]");
     if (row) {
       selected = row.dataset.case;

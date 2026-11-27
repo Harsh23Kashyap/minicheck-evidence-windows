@@ -23,6 +23,7 @@
 - Fixed a literal heading break that joined words in the accessibility tree.
 - Sized the native source dialog to the viewport and wrapped header button groups; root observed Back inside the 390px viewport at 200% text.
 - Fixed inactive source-editor tab text that axe measured at 3.59 contrast; selected states are now exposed with aria-pressed. Named the window-score group instead of labelling an untyped div.
+- Repaired utility icon shrinkage caused by global button padding. At a true 390px viewport, the toolbar fits between x156 and x374, its three action SVGs measure 18×18px (drag handle 12×12), and all 14 visible editing-bar SVGs measure 18×18. Cancel restores the page and the temporary viewport was reset.
 - Removed duplicate injected Copy controls, kept copy-failure feedback, restored application state after editor cancel/save, and retained keyboard-visible focus.
 
 ## Automated and manual accessibility evidence

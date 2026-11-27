@@ -48,5 +48,26 @@
     "phone_200_percent_document_width_css_px": 390,
     "tablet_width_css_px": 768,
     "tablet_document_width_css_px": 768
+  },
+  "utility_icon_fix": {
+    "viewport_css_px": 390,
+    "document_css_px": 390,
+    "toolbar_left": 156,
+    "toolbar_right": 374,
+    "action_svg_size": [
+      18,
+      18
+    ],
+    "drag_svg_size": [
+      12,
+      12
+    ],
+    "visible_editing_svg_count": 14,
+    "editing_svg_size": [
+      18,
+      18
+    ],
+    "cancel_restoration": "observed",
+    "viewport_reset": "observed"
   }
 }

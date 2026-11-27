@@ -115,7 +115,7 @@ if research.exists():
         y = 30 + index * 70
         lo, hi = comparison["paired_ba_delta_interval95"]
         changes.append(
-            f'<text x="0" y="{y + 17}">{name}</text><rect class="score-supported" x="220" y="{y}" width="{fixed * change_scale:.2f}" height="20"/><text x="{228 + fixed * change_scale:.2f}" y="{y + 16}">{fixed} fixes</text><rect class="score-unsupported" x="470" y="{y}" width="{regressed * change_scale:.2f}" height="20"/><text x="{478 + regressed * change_scale:.2f}" y="{y + 16}">{regressed} regressions</text>'
+            f'<text x="0" y="{y + 17}">{name}</text><rect class="score-supported" x="220" y="{y}" width="{fixed * change_scale:.2f}" height="20"/><text x="{228 + fixed * change_scale:.2f}" y="{y + 16}">{fixed} {"fix" if fixed == 1 else "fixes"}</text><rect class="score-unsupported" x="470" y="{y}" width="{regressed * change_scale:.2f}" height="20"/><text x="{478 + regressed * change_scale:.2f}" y="{y + 16}">{regressed} regressions</text>'
         )
         change_rows.append(
             f'<tr><th scope="row">{name}</th><td>{fixed}</td><td>{regressed}</td><td>{lo * 100:+.1f} to {hi * 100:+.1f} pp</td></tr>'

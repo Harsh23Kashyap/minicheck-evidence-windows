@@ -585,15 +585,18 @@ details p {
 }
 .skip {
   position: fixed;
-  top: -100px;
+  top: 16px;
   left: 16px;
   background: var(--surface);
   padding: 16px;
   z-index: 10000;
+
+  max-width: calc(100% - 32px);
+  transform: translateY(calc(-100% - 32px));
 }
 .skip:focus {
   top: 16px;
-}
+ transform: none; }
 #ui-toolbar {
   background: #fff !important;
   color: #26332e !important;

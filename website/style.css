@@ -1,7 +1,7 @@
 @font-face {
   font-family: Franklin;
   src: url("./fonts/libre-franklin.woff2") format("woff2");
-  font-display: swap;
+  font-display: optional;
   font-weight: 400 600;
 }
 :root {

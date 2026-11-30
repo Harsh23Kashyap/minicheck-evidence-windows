@@ -1,0 +1,45 @@
+name: Publish original design and clean development credits
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Check frozen sample and math
+        run: |
+          python3 - <<'PY'
+          import runpy
+          tests=runpy.run_path('tests/test_study.py')
+          for name,check in tests.items():
+              if name.startswith('test_'):
+                  check()
+          PY
+      - name: Independently check saved results
+        run: python3 scripts/check_results.py
+      - name: Build static workbench
+        run: python3 website/build.py
+      - uses: actions/configure-pages@v6.0.0
+      - name: Restore original design and retain both versions
+        run: python3 presentation/version_site.py website/dist
+      - name: Remove development credits and verify presentation files
+        run: python3 presentation/presentation_cleanup.py website/dist
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: website/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5.0.1

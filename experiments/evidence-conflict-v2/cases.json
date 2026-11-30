@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "family-19-bridge-neither",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a economist. Robin is a watchmaker.",
+      "Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-direct-neither",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a farmer. Eli is a sailor.",
+      "Robin is a sailor. Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-direct-supported-only",
+    "family": "family-01",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a cyclist. Iris is a painter.",
+      "Robin is a painter. Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-direct-neither",
+    "family": "family-03",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a teacher. Maya is a gardener.",
+      "Robin is a gardener. Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-direct-refuted-only",
+    "family": "family-03",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a teacher. Maya is a gardener.",
+      "Maya is not a swimmer. Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-direct-refuted-only",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a tailor. Zara is a driver.",
+      "Zara is not a pianist. Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-19-direct-both",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a saxophonist. Vera is a watchmaker.",
+      "Vera is not a saxophonist. Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-direct-neither",
+    "family": "family-21",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a technician. Alma is a composer.",
+      "Robin is a composer. Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-direct-refuted-only",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a biologist. Felix is a animator.",
+      "Felix is not a sprinter. Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-bridge-supported-only",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a mathematician. Robin is a cartographer.",
+      "Every mathematician is a diver. Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-bridge-supported-only",
+    "family": "family-21",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a technician. Robin is a composer.",
+      "Every technician is a archer. Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-bridge-supported-only",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a biologist. Robin is a animator.",
+      "Every biologist is a sprinter. Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-bridge-refuted-only",
+    "family": "family-15",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a astronomer. Robin is a illustrator.",
+      "No astronomer is a rower. Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-bridge-supported-only",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a farmer. Robin is a sailor.",
+      "Every farmer is a violinist. Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-bridge-supported-only",
+    "family": "family-13",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a plumber. Robin is a designer.",
+      "Every plumber is a guitarist. Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-direct-neither",
+    "family": "family-23",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a programmer. Rosa is a curator.",
+      "Robin is a curator. Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-direct-supported-only",
+    "family": "family-16",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a fencer. Otis is a weaver.",
+      "Robin is a weaver. Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-bridge-supported-only",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a accountant. Robin is a potter.",
+      "Every accountant is a surfer. Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-bridge-neither",
+    "family": "family-16",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a geologist. Robin is a weaver.",
+      "Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-bridge-both",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a botanist. Robin is a reporter.",
+      "Every botanist is a chessplayer. No botanist is a chessplayer. Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-bridge-refuted-only",
+    "family": "family-16",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a geologist. Robin is a weaver.",
+      "No geologist is a fencer. Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-bridge-refuted-only",
+    "family": "family-01",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a chemist. Robin is a painter.",
+      "No chemist is a cyclist. Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-bridge-supported-only",
+    "family": "family-12",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a architect. Robin is a translator.",
+      "Every architect is a drummer. Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-bridge-neither",
+    "family": "family-14",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a historian. Robin is a brewer.",
+      "Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-bridge-refuted-only",
+    "family": "family-07",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a librarian. Robin is a photographer.",
+      "No librarian is a climber. Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-direct-supported-only",
+    "family": "family-18",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a gymnast. Remy is a editor.",
+      "Robin is a editor. Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-direct-both",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a violinist. Eli is a sailor.",
+      "Eli is not a violinist. Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-direct-neither",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a accountant. Lila is a potter.",
+      "Robin is a potter. Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-direct-refuted-only",
+    "family": "family-18",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a physicist. Remy is a editor.",
+      "Remy is not a gymnast. Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-direct-neither",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a mathematician. Jude is a cartographer.",
+      "Robin is a cartographer. Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-direct-supported-only",
+    "family": "family-13",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a guitarist. Esme is a designer.",
+      "Robin is a designer. Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-bridge-neither",
+    "family": "family-07",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a librarian. Robin is a photographer.",
+      "Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-bridge-refuted-only",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a botanist. Robin is a reporter.",
+      "No botanist is a chessplayer. Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-19-direct-supported-only",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a saxophonist. Vera is a watchmaker.",
+      "Robin is a watchmaker. Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-direct-refuted-only",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a botanist. Thea is a reporter.",
+      "Thea is not a chessplayer. Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-bridge-supported-only",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a statistician. Robin is a filmmaker.",
+      "Every statistician is a wrestler. Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-bridge-neither",
+    "family": "family-23",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a programmer. Robin is a curator.",
+      "Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-direct-supported-only",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a surfer. Lila is a potter.",
+      "Robin is a potter. Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-bridge-both",
+    "family": "family-05",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a engineer. Robin is a sculptor.",
+      "Every engineer is a runner. No engineer is a runner. Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-direct-neither",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a statistician. Luca is a filmmaker.",
+      "Robin is a filmmaker. Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-direct-neither",
+    "family": "family-14",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a historian. Milo is a brewer.",
+      "Robin is a brewer. Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-direct-neither",
+    "family": "family-04",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a carpenter. Leo is a writer.",
+      "Robin is a writer. Every writer is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-direct-refuted-only",
+    "family": "family-16",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a geologist. Otis is a weaver.",
+      "Otis is not a fencer. Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-bridge-neither",
+    "family": "family-12",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a architect. Robin is a translator.",
+      "Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-bridge-both",
+    "family": "family-23",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a programmer. Robin is a curator.",
+      "Every programmer is a trumpeter. No programmer is a trumpeter. Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-bridge-neither",
+    "family": "family-04",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a carpenter. Robin is a writer.",
+      "Every writer is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-bridge-supported-only",
+    "family": "family-07",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a librarian. Robin is a photographer.",
+      "Every librarian is a climber. Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-direct-both",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a wrestler. Luca is a filmmaker.",
+      "Luca is not a wrestler. Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-direct-refuted-only",
+    "family": "family-12",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a architect. Arlo is a translator.",
+      "Arlo is not a drummer. Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-bridge-neither",
+    "family": "family-08",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a mechanic. Robin is a poet.",
+      "Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-direct-neither",
+    "family": "family-05",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a engineer. Nora is a sculptor.",
+      "Robin is a sculptor. Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-direct-both",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a chessplayer. Thea is a reporter.",
+      "Thea is not a chessplayer. Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-direct-neither",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a botanist. Thea is a reporter.",
+      "Robin is a reporter. Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-bridge-both",
+    "family": "family-14",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a historian. Robin is a brewer.",
+      "Every historian is a juggler. No historian is a juggler. Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-direct-both",
+    "family": "family-13",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a guitarist. Esme is a designer.",
+      "Esme is not a guitarist. Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-direct-supported-only",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a pianist. Zara is a driver.",
+      "Robin is a driver. Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-direct-supported-only",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a chessplayer. Thea is a reporter.",
+      "Robin is a reporter. Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-direct-both",
+    "family": "family-14",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a juggler. Milo is a brewer.",
+      "Milo is not a juggler. Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-bridge-neither",
+    "family": "family-02",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a baker. Robin is a pilot.",
+      "Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-bridge-both",
+    "family": "family-08",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a mechanic. Robin is a poet.",
+      "Every mechanic is a skater. No mechanic is a skater. Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-bridge-both",
+    "family": "family-07",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a librarian. Robin is a photographer.",
+      "Every librarian is a climber. No librarian is a climber. Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-bridge-supported-only",
+    "family": "family-18",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a physicist. Robin is a editor.",
+      "Every physicist is a gymnast. Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-bridge-refuted-only",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a statistician. Robin is a filmmaker.",
+      "No statistician is a wrestler. Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-bridge-both",
+    "family": "family-15",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a astronomer. Robin is a illustrator.",
+      "Every astronomer is a rower. No astronomer is a rower. Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-bridge-both",
+    "family": "family-04",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a carpenter. Robin is a writer.",
+      "Every carpenter is a dancer. No carpenter is a dancer. Every writer is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-bridge-neither",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a accountant. Robin is a potter.",
+      "Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-bridge-refuted-only",
+    "family": "family-21",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a technician. Robin is a composer.",
+      "No technician is a archer. Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-direct-neither",
+    "family": "family-16",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a geologist. Otis is a weaver.",
+      "Robin is a weaver. Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-bridge-refuted-only",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a biologist. Robin is a animator.",
+      "No biologist is a sprinter. Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-bridge-both",
+    "family": "family-13",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a plumber. Robin is a designer.",
+      "Every plumber is a guitarist. No plumber is a guitarist. Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-bridge-both",
+    "family": "family-12",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a architect. Robin is a translator.",
+      "Every architect is a drummer. No architect is a drummer. Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-direct-supported-only",
+    "family": "family-05",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a runner. Nora is a sculptor.",
+      "Robin is a sculptor. Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-bridge-refuted-only",
+    "family": "family-05",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a engineer. Robin is a sculptor.",
+      "No engineer is a runner. Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-bridge-refuted-only",
+    "family": "family-08",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a mechanic. Robin is a poet.",
+      "No mechanic is a skater. Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-bridge-refuted-only",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a mathematician. Robin is a cartographer.",
+      "No mathematician is a diver. Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-19-direct-refuted-only",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a economist. Vera is a watchmaker.",
+      "Vera is not a saxophonist. Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-direct-refuted-only",
+    "family": "family-14",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a historian. Milo is a brewer.",
+      "Milo is not a juggler. Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-bridge-neither",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a mathematician. Robin is a cartographer.",
+      "Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-direct-both",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a diver. Jude is a cartographer.",
+      "Jude is not a diver. Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-bridge-refuted-only",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a tailor. Robin is a driver.",
+      "No tailor is a pianist. Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-bridge-supported-only",
+    "family": "family-08",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a mechanic. Robin is a poet.",
+      "Every mechanic is a skater. Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-bridge-neither",
+    "family": "family-21",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a technician. Robin is a composer.",
+      "Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-bridge-supported-only",
+    "family": "family-23",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a programmer. Robin is a curator.",
+      "Every programmer is a trumpeter. Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-bridge-refuted-only",
+    "family": "family-18",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a physicist. Robin is a editor.",
+      "No physicist is a gymnast. Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-direct-supported-only",
+    "family": "family-02",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a singer. Owen is a pilot.",
+      "Robin is a pilot. Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-direct-both",
+    "family": "family-16",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a fencer. Otis is a weaver.",
+      "Otis is not a fencer. Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-bridge-neither",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a statistician. Robin is a filmmaker.",
+      "Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-direct-refuted-only",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a mathematician. Jude is a cartographer.",
+      "Jude is not a diver. Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-direct-both",
+    "family": "family-15",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a rower. Cleo is a illustrator.",
+      "Cleo is not a rower. Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-bridge-both",
+    "family": "family-10",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a dentist. Robin is a florist.",
+      "Every dentist is a hiker. No dentist is a hiker. Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-bridge-neither",
+    "family": "family-01",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a chemist. Robin is a painter.",
+      "Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-bridge-supported-only",
+    "family": "family-15",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a astronomer. Robin is a illustrator.",
+      "Every astronomer is a rower. Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-direct-refuted-only",
+    "family": "family-02",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a baker. Owen is a pilot.",
+      "Owen is not a singer. Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-direct-both",
+    "family": "family-02",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a singer. Owen is a pilot.",
+      "Owen is not a singer. Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-direct-both",
+    "family": "family-10",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a hiker. Hugo is a florist.",
+      "Hugo is not a hiker. Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-direct-supported-only",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a sprinter. Felix is a animator.",
+      "Robin is a animator. Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-direct-supported-only",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a diver. Jude is a cartographer.",
+      "Robin is a cartographer. Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-direct-supported-only",
+    "family": "family-07",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a climber. Ada is a photographer.",
+      "Robin is a photographer. Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-bridge-both",
+    "family": "family-02",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a baker. Robin is a pilot.",
+      "Every baker is a singer. No baker is a singer. Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-direct-neither",
+    "family": "family-15",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a astronomer. Cleo is a illustrator.",
+      "Robin is a illustrator. Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-bridge-refuted-only",
+    "family": "family-10",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a dentist. Robin is a florist.",
+      "No dentist is a hiker. Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-direct-both",
+    "family": "family-12",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a drummer. Arlo is a translator.",
+      "Arlo is not a drummer. Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-direct-both",
+    "family": "family-05",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a runner. Nora is a sculptor.",
+      "Nora is not a runner. Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-bridge-refuted-only",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a farmer. Robin is a sailor.",
+      "No farmer is a violinist. Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-bridge-neither",
+    "family": "family-13",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a plumber. Robin is a designer.",
+      "Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-19-bridge-refuted-only",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a economist. Robin is a watchmaker.",
+      "No economist is a saxophonist. Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-bridge-refuted-only",
+    "family": "family-14",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a historian. Robin is a brewer.",
+      "No historian is a juggler. Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-bridge-refuted-only",
+    "family": "family-12",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a architect. Robin is a translator.",
+      "No architect is a drummer. Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-direct-refuted-only",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a farmer. Eli is a sailor.",
+      "Eli is not a violinist. Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-direct-supported-only",
+    "family": "family-10",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a hiker. Hugo is a florist.",
+      "Robin is a florist. Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-direct-refuted-only",
+    "family": "family-04",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a carpenter. Leo is a writer.",
+      "Leo is not a dancer. Every writer is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-direct-neither",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a tailor. Zara is a driver.",
+      "Robin is a driver. Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-bridge-supported-only",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a tailor. Robin is a driver.",
+      "Every tailor is a pianist. Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-direct-both",
+    "family": "family-04",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a dancer. Leo is a writer.",
+      "Leo is not a dancer. Every writer is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-bridge-supported-only",
+    "family": "family-16",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a geologist. Robin is a weaver.",
+      "Every geologist is a fencer. Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-bridge-neither",
+    "family": "family-05",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a engineer. Robin is a sculptor.",
+      "Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-direct-refuted-only",
+    "family": "family-21",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a technician. Alma is a composer.",
+      "Alma is not a archer. Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-direct-refuted-only",
+    "family": "family-01",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a chemist. Iris is a painter.",
+      "Iris is not a cyclist. Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-direct-refuted-only",
+    "family": "family-08",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a mechanic. Finn is a poet.",
+      "Finn is not a skater. Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-direct-neither",
+    "family": "family-01",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a chemist. Iris is a painter.",
+      "Robin is a painter. Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-direct-refuted-only",
+    "family": "family-10",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a dentist. Hugo is a florist.",
+      "Hugo is not a hiker. Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-bridge-both",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a biologist. Robin is a animator.",
+      "Every biologist is a sprinter. No biologist is a sprinter. Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-bridge-neither",
+    "family": "family-18",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a physicist. Robin is a editor.",
+      "Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-direct-supported-only",
+    "family": "family-08",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a skater. Finn is a poet.",
+      "Robin is a poet. Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-direct-both",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a sprinter. Felix is a animator.",
+      "Felix is not a sprinter. Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-direct-both",
+    "family": "family-21",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a archer. Alma is a composer.",
+      "Alma is not a archer. Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-bridge-neither",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a tailor. Robin is a driver.",
+      "Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-19-bridge-supported-only",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a economist. Robin is a watchmaker.",
+      "Every economist is a saxophonist. Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-direct-supported-only",
+    "family": "family-04",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a dancer. Leo is a writer.",
+      "Robin is a writer. Every writer is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-direct-supported-only",
+    "family": "family-03",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a swimmer. Maya is a gardener.",
+      "Robin is a gardener. Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-bridge-neither",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a farmer. Robin is a sailor.",
+      "Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-bridge-both",
+    "family": "family-01",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a chemist. Robin is a painter.",
+      "Every chemist is a cyclist. No chemist is a cyclist. Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-direct-neither",
+    "family": "family-07",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a librarian. Ada is a photographer.",
+      "Robin is a photographer. Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-direct-refuted-only",
+    "family": "family-05",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a engineer. Nora is a sculptor.",
+      "Nora is not a runner. Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-direct-both",
+    "family": "family-23",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a trumpeter. Rosa is a curator.",
+      "Rosa is not a trumpeter. Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-16-bridge-both",
+    "family": "family-16",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Otis",
+    "target": "fencer",
+    "positive_claim": "Otis is a fencer.",
+    "negative_claim": "Otis is not a fencer.",
+    "blocks": [
+      "Otis is a geologist. Robin is a weaver.",
+      "Every geologist is a fencer. No geologist is a fencer. Every weaver is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-direct-both",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a pianist. Zara is a driver.",
+      "Zara is not a pianist. Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-direct-supported-only",
+    "family": "family-12",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a drummer. Arlo is a translator.",
+      "Robin is a translator. Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-bridge-neither",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a biologist. Robin is a animator.",
+      "Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-bridge-both",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a farmer. Robin is a sailor.",
+      "Every farmer is a violinist. No farmer is a violinist. Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-bridge-refuted-only",
+    "family": "family-02",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a baker. Robin is a pilot.",
+      "No baker is a singer. Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-bridge-supported-only",
+    "family": "family-03",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a teacher. Robin is a gardener.",
+      "Every teacher is a swimmer. Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-direct-refuted-only",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a statistician. Luca is a filmmaker.",
+      "Luca is not a wrestler. Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-direct-neither",
+    "family": "family-08",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a mechanic. Finn is a poet.",
+      "Robin is a poet. Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-direct-refuted-only",
+    "family": "family-23",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a programmer. Rosa is a curator.",
+      "Rosa is not a trumpeter. Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-19-bridge-both",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a economist. Robin is a watchmaker.",
+      "Every economist is a saxophonist. No economist is a saxophonist. Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-bridge-supported-only",
+    "family": "family-14",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a historian. Robin is a brewer.",
+      "Every historian is a juggler. Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-bridge-supported-only",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a botanist. Robin is a reporter.",
+      "Every botanist is a chessplayer. Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-bridge-neither",
+    "family": "family-03",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a teacher. Robin is a gardener.",
+      "Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-bridge-both",
+    "family": "family-21",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a technician. Robin is a composer.",
+      "Every technician is a archer. No technician is a archer. Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-bridge-refuted-only",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a accountant. Robin is a potter.",
+      "No accountant is a surfer. Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-21-direct-supported-only",
+    "family": "family-21",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Alma",
+    "target": "archer",
+    "positive_claim": "Alma is a archer.",
+    "negative_claim": "Alma is not a archer.",
+    "blocks": [
+      "Alma is a archer. Alma is a composer.",
+      "Robin is a composer. Every composer is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-direct-neither",
+    "family": "family-02",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a baker. Owen is a pilot.",
+      "Robin is a pilot. Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-bridge-supported-only",
+    "family": "family-04",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a carpenter. Robin is a writer.",
+      "Every carpenter is a dancer. Every writer is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-direct-neither",
+    "family": "family-18",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a physicist. Remy is a editor.",
+      "Robin is a editor. Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-17-bridge-neither",
+    "family": "family-17",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Thea",
+    "target": "chessplayer",
+    "positive_claim": "Thea is a chessplayer.",
+    "negative_claim": "Thea is not a chessplayer.",
+    "blocks": [
+      "Thea is a botanist. Robin is a reporter.",
+      "Every reporter is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-bridge-refuted-only",
+    "family": "family-03",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a teacher. Robin is a gardener.",
+      "No teacher is a swimmer. Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-bridge-supported-only",
+    "family": "family-10",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a dentist. Robin is a florist.",
+      "Every dentist is a hiker. Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-05-bridge-supported-only",
+    "family": "family-05",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Nora",
+    "target": "runner",
+    "positive_claim": "Nora is a runner.",
+    "negative_claim": "Nora is not a runner.",
+    "blocks": [
+      "Nora is a engineer. Robin is a sculptor.",
+      "Every engineer is a runner. Every sculptor is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-bridge-neither",
+    "family": "family-10",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a dentist. Robin is a florist.",
+      "Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-direct-refuted-only",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a accountant. Lila is a potter.",
+      "Lila is not a surfer. Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-bridge-refuted-only",
+    "family": "family-23",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a programmer. Robin is a curator.",
+      "No programmer is a trumpeter. Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-10-direct-neither",
+    "family": "family-10",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Hugo",
+    "target": "hiker",
+    "positive_claim": "Hugo is a hiker.",
+    "negative_claim": "Hugo is not a hiker.",
+    "blocks": [
+      "Hugo is a dentist. Hugo is a florist.",
+      "Robin is a florist. Every florist is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-direct-both",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a surfer. Lila is a potter.",
+      "Lila is not a surfer. Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-08-direct-both",
+    "family": "family-08",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Finn",
+    "target": "skater",
+    "positive_claim": "Finn is a skater.",
+    "negative_claim": "Finn is not a skater.",
+    "blocks": [
+      "Finn is a skater. Finn is a poet.",
+      "Finn is not a skater. Every poet is a visitor."
+    ]
+  },
+  {
+    "id": "family-11-bridge-both",
+    "family": "family-11",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Lila",
+    "target": "surfer",
+    "positive_claim": "Lila is a surfer.",
+    "negative_claim": "Lila is not a surfer.",
+    "blocks": [
+      "Lila is a accountant. Robin is a potter.",
+      "Every accountant is a surfer. No accountant is a surfer. Every potter is a visitor."
+    ]
+  },
+  {
+    "id": "family-20-direct-neither",
+    "family": "family-20",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Felix",
+    "target": "sprinter",
+    "positive_claim": "Felix is a sprinter.",
+    "negative_claim": "Felix is not a sprinter.",
+    "blocks": [
+      "Felix is a biologist. Felix is a animator.",
+      "Robin is a animator. Every animator is a visitor."
+    ]
+  },
+  {
+    "id": "family-23-direct-supported-only",
+    "family": "family-23",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Rosa",
+    "target": "trumpeter",
+    "positive_claim": "Rosa is a trumpeter.",
+    "negative_claim": "Rosa is not a trumpeter.",
+    "blocks": [
+      "Rosa is a trumpeter. Rosa is a curator.",
+      "Robin is a curator. Every curator is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-direct-supported-only",
+    "family": "family-15",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a rower. Cleo is a illustrator.",
+      "Robin is a illustrator. Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-bridge-refuted-only",
+    "family": "family-13",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a plumber. Robin is a designer.",
+      "No plumber is a guitarist. Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-direct-both",
+    "family": "family-18",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a gymnast. Remy is a editor.",
+      "Remy is not a gymnast. Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-06-direct-supported-only",
+    "family": "family-06",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Eli",
+    "target": "violinist",
+    "positive_claim": "Eli is a violinist.",
+    "negative_claim": "Eli is not a violinist.",
+    "blocks": [
+      "Eli is a violinist. Eli is a sailor.",
+      "Robin is a sailor. Every sailor is a visitor."
+    ]
+  },
+  {
+    "id": "family-19-direct-neither",
+    "family": "family-19",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Vera",
+    "target": "saxophonist",
+    "positive_claim": "Vera is a saxophonist.",
+    "negative_claim": "Vera is not a saxophonist.",
+    "blocks": [
+      "Vera is a economist. Vera is a watchmaker.",
+      "Robin is a watchmaker. Every watchmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-02-bridge-supported-only",
+    "family": "family-02",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Owen",
+    "target": "singer",
+    "positive_claim": "Owen is a singer.",
+    "negative_claim": "Owen is not a singer.",
+    "blocks": [
+      "Owen is a baker. Robin is a pilot.",
+      "Every baker is a singer. Every pilot is a visitor."
+    ]
+  },
+  {
+    "id": "family-12-direct-neither",
+    "family": "family-12",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Arlo",
+    "target": "drummer",
+    "positive_claim": "Arlo is a drummer.",
+    "negative_claim": "Arlo is not a drummer.",
+    "blocks": [
+      "Arlo is a architect. Arlo is a translator.",
+      "Robin is a translator. Every translator is a visitor."
+    ]
+  },
+  {
+    "id": "family-09-bridge-both",
+    "family": "family-09",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Zara",
+    "target": "pianist",
+    "positive_claim": "Zara is a pianist.",
+    "negative_claim": "Zara is not a pianist.",
+    "blocks": [
+      "Zara is a tailor. Robin is a driver.",
+      "Every tailor is a pianist. No tailor is a pianist. Every driver is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-direct-both",
+    "family": "family-07",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a climber. Ada is a photographer.",
+      "Ada is not a climber. Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-bridge-neither",
+    "family": "family-15",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "neither",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a astronomer. Robin is a illustrator.",
+      "Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-bridge-both",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a statistician. Robin is a filmmaker.",
+      "Every statistician is a wrestler. No statistician is a wrestler. Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-direct-both",
+    "family": "family-01",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a cyclist. Iris is a painter.",
+      "Iris is not a cyclist. Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-22-bridge-both",
+    "family": "family-22",
+    "split": "dev",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Jude",
+    "target": "diver",
+    "positive_claim": "Jude is a diver.",
+    "negative_claim": "Jude is not a diver.",
+    "blocks": [
+      "Jude is a mathematician. Robin is a cartographer.",
+      "Every mathematician is a diver. No mathematician is a diver. Every cartographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-direct-refuted-only",
+    "family": "family-13",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a plumber. Esme is a designer.",
+      "Esme is not a guitarist. Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-07-direct-refuted-only",
+    "family": "family-07",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Ada",
+    "target": "climber",
+    "positive_claim": "Ada is a climber.",
+    "negative_claim": "Ada is not a climber.",
+    "blocks": [
+      "Ada is a librarian. Ada is a photographer.",
+      "Ada is not a climber. Every photographer is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-direct-both",
+    "family": "family-03",
+    "split": "test",
+    "mode": "direct",
+    "gold": "both",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a swimmer. Maya is a gardener.",
+      "Maya is not a swimmer. Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-03-bridge-both",
+    "family": "family-03",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Maya",
+    "target": "swimmer",
+    "positive_claim": "Maya is a swimmer.",
+    "negative_claim": "Maya is not a swimmer.",
+    "blocks": [
+      "Maya is a teacher. Robin is a gardener.",
+      "Every teacher is a swimmer. No teacher is a swimmer. Every gardener is a visitor."
+    ]
+  },
+  {
+    "id": "family-01-bridge-supported-only",
+    "family": "family-01",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "supported-only",
+    "subject": "Iris",
+    "target": "cyclist",
+    "positive_claim": "Iris is a cyclist.",
+    "negative_claim": "Iris is not a cyclist.",
+    "blocks": [
+      "Iris is a chemist. Robin is a painter.",
+      "Every chemist is a cyclist. Every painter is a visitor."
+    ]
+  },
+  {
+    "id": "family-18-bridge-both",
+    "family": "family-18",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "both",
+    "subject": "Remy",
+    "target": "gymnast",
+    "positive_claim": "Remy is a gymnast.",
+    "negative_claim": "Remy is not a gymnast.",
+    "blocks": [
+      "Remy is a physicist. Robin is a editor.",
+      "Every physicist is a gymnast. No physicist is a gymnast. Every editor is a visitor."
+    ]
+  },
+  {
+    "id": "family-15-direct-refuted-only",
+    "family": "family-15",
+    "split": "test",
+    "mode": "direct",
+    "gold": "refuted-only",
+    "subject": "Cleo",
+    "target": "rower",
+    "positive_claim": "Cleo is a rower.",
+    "negative_claim": "Cleo is not a rower.",
+    "blocks": [
+      "Cleo is a astronomer. Cleo is a illustrator.",
+      "Cleo is not a rower. Every illustrator is a visitor."
+    ]
+  },
+  {
+    "id": "family-14-direct-supported-only",
+    "family": "family-14",
+    "split": "test",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Milo",
+    "target": "juggler",
+    "positive_claim": "Milo is a juggler.",
+    "negative_claim": "Milo is not a juggler.",
+    "blocks": [
+      "Milo is a juggler. Milo is a brewer.",
+      "Robin is a brewer. Every brewer is a visitor."
+    ]
+  },
+  {
+    "id": "family-24-direct-supported-only",
+    "family": "family-24",
+    "split": "dev",
+    "mode": "direct",
+    "gold": "supported-only",
+    "subject": "Luca",
+    "target": "wrestler",
+    "positive_claim": "Luca is a wrestler.",
+    "negative_claim": "Luca is not a wrestler.",
+    "blocks": [
+      "Luca is a wrestler. Luca is a filmmaker.",
+      "Robin is a filmmaker. Every filmmaker is a visitor."
+    ]
+  },
+  {
+    "id": "family-13-direct-neither",
+    "family": "family-13",
+    "split": "test",
+    "mode": "direct",
+    "gold": "neither",
+    "subject": "Esme",
+    "target": "guitarist",
+    "positive_claim": "Esme is a guitarist.",
+    "negative_claim": "Esme is not a guitarist.",
+    "blocks": [
+      "Esme is a plumber. Esme is a designer.",
+      "Robin is a designer. Every designer is a visitor."
+    ]
+  },
+  {
+    "id": "family-04-bridge-refuted-only",
+    "family": "family-04",
+    "split": "test",
+    "mode": "bridge",
+    "gold": "refuted-only",
+    "subject": "Leo",
+    "target": "dancer",
+    "positive_claim": "Leo is a dancer.",
+    "negative_claim": "Leo is not a dancer.",
+    "blocks": [
+      "Leo is a carpenter. Robin is a writer.",
+      "No carpenter is a dancer. Every writer is a visitor."
+    ]
+  }
+]

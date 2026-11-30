@@ -1,0 +1,30 @@
+{
+  "baseline_head": "53ad0e8daf9baa0779efc89a862c97dba3c65aae",
+  "files": {
+    ".github/workflows/pages.yml": "f235ff278fb37f2d7e36e6c1168a5f7465d812fa3068767194117ae11b658ce6",
+    "FINDINGS.md": "a44398760641f333ed18d0c41932aa87155f87d06fce230eb2d5a5d75a1b5812",
+    "PROTOCOL.md": "f0d9c54d0fab96f0677020087be9b11e3ab9a9e2d937329bc5bf1657e51ca29c",
+    "SOURCES.md": "9af79d72ae12bffd7426448157ab8de550c1a2e40fbd6f77c0102cae16f4911c",
+    "pyproject.toml": "737cdab6b15b2e297dd7485cf3d3e037d99edf3ee1be5bf1e60e93fc367ebc0b",
+    "results/editor-keyboard-contrast-audit.json": "141a22aca488a1c6c7829de9fa664253cf8a37d260c695c36eda319e6609b3d9",
+    "results/sample-manifest.json": "96c47954bcd17c56e63c41563acfe3364aadcf49c522540b6046c1a5f8709e03",
+    "results/study.json": "d99c8c623dc4b5689bc23f5df5bdd219ee53de05cb80e3dd26949b72a67c6e43",
+    "scripts/acquire.py": "6e645bd4c13c5d1c7cccda01961b12e7db9a45f21d3690b859389c84a8f73342",
+    "scripts/check_adapter.py": "562e77592dd9d3ad0762d92000cf531ed6f62ec48e2baa0b4f43533ca2e1a896",
+    "scripts/check_results.py": "024af333b5e3edef0af8d7128aa6b6865e72839068c765f1dd74d66af2978472",
+    "scripts/download_model.py": "1ca3f4a67b70a72f02ba0eae658a60213980d21a26e0b637668994cd2874e3fb",
+    "scripts/export_excerpts.py": "ae66c085e35cbc6adbfea67a5f114c09a9ecd4875c81ea927d59875914ef154a",
+    "scripts/report_extra.py": "c6361017a344e7c3e1802e1acf211761efa58715c1f158f75ee0a0efb40e16e1",
+    "scripts/study.py": "401e4d41783c8d2ce941924ac2abb4b87bf5e341f52c7100b8ce2133ed4d1116",
+    "sources/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "sources/README.md": "0e93835c8414847d0b349ee7830537e00d45e5d06ba55fbb6254fe14d4343776",
+    "sources/aggrefact--README.md": "a00bbb42447ada1ac86aeefbcb06d5102250c8a7c8f087977534c0f48a2f7445",
+    "sources/aggrefact--utils.py": "f388cd3346817164bd75323286ddbb16dc09cdc328a4d92efea2a0bb2f9ce5cd",
+    "sources/benchmark_evaluation_demo.ipynb": "19e7dc41081017379b53d2a1b3d107bbea8d45b2c96aa0386dfc37aeae2d9f29",
+    "sources/minicheck--inference.py": "325292ec98f0e0902ada035d0e0d0395017082bd1b12a7a8e63e2d15df012d5a",
+    "sources/minicheck.py": "bf1f7e7dc0d4eec7633c61d9c23eee720feea8422fe757394acc678155eed9b6",
+    "sources/pyproject.toml": "88c38559fdb15b2def225570617dd28cece3e41a93b762d9515b40771da2f02b",
+    "tests/test_study.py": "a20d36c7c4e8a9ff92548396b6581babf54aec4f55cd647a42c1f4e06ac031e3",
+    "uv.lock": "3058d3e4b200bfc55b254400d2f65743c7c07f8755be26116ad6b5ed6c9f5741"
+  }
+}

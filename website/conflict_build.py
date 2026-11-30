@@ -42,9 +42,13 @@ def build(content, out):
     for source, target in [('PROTOCOL.md','conflict-protocol.md'),('FINDINGS.md','conflict-findings.md'),('run-01/analysis.json','conflict-analysis.json')]:
         shutil.copy2(EXP / source, out / 'downloads' / target)
     names = [p for p in EXP.rglob('*') if p.is_file() and p.suffix in ['.md','.py','.json','.jsonl'] and '__pycache__' not in p.parts]
-    with zipfile.ZipFile(out / 'downloads/conflict-source.zip','w',zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(out / 'downloads/conflict-source.zip', 'w') as z:
         for p in sorted(names):
-            z.write(p, 'evidence-conflict-v2/' + p.relative_to(EXP).as_posix())
+            info = zipfile.ZipInfo('evidence-conflict-v2/' + p.relative_to(EXP).as_posix(), (2026, 11, 30, 0, 0, 0))
+            info.create_system = 3
+            info.external_attr = 0o100644 << 16
+            info.compress_type = zipfile.ZIP_STORED
+            z.writestr(info, p.read_bytes())
     content = content.replace('<!-- PACKET_APP -->',(WEB / 'packet.html').read_text()).replace('<!-- CONFLICT_RESULTS -->',result).replace('/* STYLE */',(WEB/'packet.css').read_text()).replace('READING_VERSION',hashlib.sha256((WEB/'reading.js').read_bytes()).hexdigest()[:12]).replace('PACKET_VERSION',hashlib.sha256((out/'packet.js').read_bytes()).hexdigest()[:12])
 
     import re

@@ -201,7 +201,7 @@ document.addEventListener('click', e => {
   if (id === 'packet-play') play();
   const stage = e.target.closest('[data-packet-step]'); if (stage) { stop(); setStep(Number(stage.dataset.packetStep)); stop(); }
 });
-document.addEventListener('ui-motion-paused', e => { globallyPaused = e.detail; if (globallyPaused) stop(); });
+document.addEventListener('ui-motion-paused', e => { globallyPaused = e.detail; stop(); });
 document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
 reduced.addEventListener('change', () => { stop(); });
 document.addEventListener('ui-content-restored', () => { if (data) { $('packet-app').setAttribute('aria-busy','false'); $('packet-controls').hidden = false; showList(); } else if ($('packet-depth')?.open) load(); });

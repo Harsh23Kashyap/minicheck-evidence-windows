@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "cases": 192,
+  "unique_calls": 1200,
+  "logical_calls": 1536,
+  "primary_n": 64,
+  "analysis_sha256": "1a17b51ea0d6d935ffae15fe2580c7a957f3955cfe617b39fb0734a3da45e9d1",
+  "scores_sha256": "d70e2604a952c6ac47116ccda9e3a8d92cd659766bf6be0cfdebe6aff85b5f7f",
+  "bootstrap_independently_recomputed": true
+}

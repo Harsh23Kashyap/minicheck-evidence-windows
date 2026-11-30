@@ -138,13 +138,15 @@ content = (
     .replace("<!-- STATUS -->", status)
     .replace("<!-- RESULTS -->", results)
 )
-content = content.replace("/* STYLE */", (WEB / "style.css").read_text()).replace(
+content = content.replace("/* STYLE */", (WEB / "style.css").read_text() + "\n" + (WEB / "packet.css").read_text()).replace(
     "/* DATA */", json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")
 )
 app = (WEB / "app.js").read_bytes()
 content = content.replace("VERSION", hashlib.sha256(app).hexdigest()[:12]).replace(
     "<!-- EDITOR -->", (WEB / "editor.html").read_text()
 )
+from conflict_build import build as build_conflict
+content = build_conflict(content, OUT)
 (OUT / "index.html").write_text(content)
 shutil.copy2(WEB / "app.js", OUT / "app.js")
 shutil.copytree(WEB / "fonts", OUT / "fonts", dirs_exist_ok=True)

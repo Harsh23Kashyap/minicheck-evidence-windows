@@ -1,0 +1,17 @@
+{
+  "registration_sha256": "30f1e7c71ee98476f7ceb3aa24482a74a6fa140f89f383356cf721dfa2a765a3",
+  "checkpoint_sha256": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+  "model_revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+  "python": "3.11.14",
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "device": "mps",
+  "precision": "float32",
+  "oracle": {
+    "cases": 192,
+    "dev_families": 8,
+    "test_families": 16,
+    "subset_checks": 768,
+    "labels_independently_parsed": true
+  }
+}

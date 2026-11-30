@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="A local MiniCheck evidence-window study on original AggreFact data"
+      content="Inspect signed evidence proofs and a negative MiniCheck diagnostic alongside the preserved original AggreFact study."
     />
-    <title>Evidence Windows · MiniCheck study</title>
+    <title>Evidence Windows · support and conflict</title>
     <link
       rel="preload"
       href="./fonts/libre-franklin.woff2"
@@ -20,24 +20,40 @@
     </style>
   </head>
   <body>
-    <a class="skip" href="#workbench">Skip to evidence workbench</a>
+    <a class="skip" href="#packet-depth">Skip to evidence packet review</a>
     <main id="ui-content">
       <header class="wrap masthead">
         <a class="wordmark" href="#"
           >Evidence Windows<span>MiniCheck study</span></a
         >
         <nav aria-label="Main">
-          <a href="#workbench">Inspect a claim</a><a href="#results">Results</a
-          ><a href="#method">Method</a
+          <a href="#packet-depth">Review a packet</a><a href="#comparison-depth">Results</a
+          ><a href="#methods-depth">Methods</a
           ><button id="motion" aria-pressed="false">Pause motion</button
           ><button id="theme">Dark theme</button>
         </nav>
       </header>
+      <section class="wrap opening">
+        <p class="eyebrow">Evidence Windows · a signed-evidence diagnostic</p>
+        <h1>What if the evidence supports both sides?</h1>
+        <p class="lead">A premise and a rule can jointly support a claim. Another rule can support its negation. Inspect both paths before treating a support score as a verdict.</p>
+        <p class="opening-result"><strong>Joining evidence did not recover split proofs.</strong> Both methods scored 16/64 (25%) on the held-out bridge task. Joined versus fragment: 0.0 pp, 95% interval −4.7 to +4.7 pp. Neither recovered a conflict case.</p>
+        <a class="primary" href="#packet-depth">Inspect one evidence packet <span aria-hidden="true">↗</span></a>
+        <p class="caption">Authored restricted-grammar cases · one fixed MiniCheck checkpoint · saved inference. These results concern a new four-state proxy, with shared grammar and fixture wording limitations; they do not measure the paper’s original binary benchmark.</p>
+        <p class="byline">Harsh Kashyap · Independent study with Codex assistance · following <a href="https://aclanthology.org/2024.emnlp-main.499/">Tang, Laban and Durrett’s MiniCheck</a></p>
+      </section>
+      <details class="wrap depth" id="packet-depth"><summary>Inspect an evidence packet<span>Choose evidence, trace signed proofs, record and export your review</span></summary>
+        <section class="section" aria-label="Evidence packet review desk"><!-- PACKET_APP --></section>
+      </details>
+      <details class="wrap depth" id="comparison-depth"><summary>Read the new comparison<span>Primary tie, failed conflict recovery, costs and all outcomes</span></summary>
+        <section class="section" id="conflict-results"><!-- CONFLICT_RESULTS --></section>
+      </details>
+      <details class="wrap depth" id="original-depth"><summary>Explore the original 160-document study<span>Real AggreFact excerpts; neighbor pairs did not improve accuracy</span></summary>
       <section class="wrap hero">
         <div>
           <p class="eyebrow">Evidence, divided</p>
           <p class="run-status"><!-- RUN_STATUS --></p>
-          <h1>How much context does a claim need?</h1>
+          <h2>How much context does a claim need?</h2>
           <p class="lead">
             A local MiniCheck experiment on real, labelled summaries. Compare
             its original evidence chunks with smaller windows and a simple
@@ -227,6 +243,10 @@
           </p>
         </details>
       </section>
+      </details>
+      <details class="wrap depth" id="methods-depth"><summary>Methods, sources and next experiment<span>Frozen protocols, exact records, reproduction and visibly unrun work</span></summary>
+        <section class="section"><h2>What this extension contributes</h2><p class="lead">An independently checked boundary diagnostic and a packet-review application. Four-state signed support combines known mechanisms; it is not a new contradiction detector.</p><p class="caption">All 192 authored fixtures share a grammar. Some use “a” before vowel-initial occupations; frozen wording remains unchanged after scoring. The checkpoint/runtime’s compatibility with the authors’ older Transformers version is unverified. The primary and all secondary results, including failures, are retained.</p>
+        <h3>Next experiment · unrun</h3><p class="caption">Fix grammatical articles prospectively, add fresh independently labelled contradiction and neutral cases, include a contradiction-capable control and validate model-output parity before evaluating calibrated channels. This inspected cohort cannot become an unseen test.</p><h3>A bounded contribution under guidance</h3><p class="caption">Build source-bound review/export tooling, test entailment-versus-conflict distinctions and evaluate a prospectively specified baseline. Human review-time benefit remains unmeasured.</p><div class="downloads"><a href="./downloads/conflict-protocol.md">New frozen protocol<span>Authored cohort and fixed primary endpoint</span></a><a href="./downloads/conflict-findings.md">New findings and limits<span>Tie, losses and fixture limitations</span></a><a href="./downloads/conflict-analysis.json">All new saved results<span>192 cases and both polarity channels</span></a><a href="./downloads/conflict-source.zip">Diagnostic source bundle<span>Code, fixtures, raw scores and first receipts</span></a></div></section>
       <section id="method" class="wrap section method">
         <div>
           <h2>A small experiment <br />with an explicit boundary</h2>
@@ -295,6 +315,7 @@ uv run python website/build.py</code></pre>
           >
         </div>
       </section>
+      </details>
       <footer class="wrap footer">
         <p>
           Harsh Kashyap · Independent study with Codex assistance<br />No NYU
@@ -310,6 +331,8 @@ uv run python website/build.py</code></pre>
       /* DATA */
     </script>
     <script src="./app.js?v=VERSION" defer></script>
+    <script src="./reading.js?v=READING_VERSION" defer></script>
+    <script type="module" src="./packet.js?v=PACKET_VERSION"></script>
     <!-- EDITOR -->
   </body>
 </html>

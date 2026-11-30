@@ -1,0 +1,26 @@
+<div id="packet-app" aria-busy="true">
+  <p id="packet-status" role="status">Open the desk to load the saved evidence packets.</p>
+  <button id="packet-retry" hidden>Retry loading evidence</button>
+  <div id="packet-controls" hidden>
+    <p class="caption">Authored signed-fact sandbox · exact local proof + saved MiniCheck outputs. Choose a packet, test a premise removal, then export your review.</p>
+    <div class="packet-filters">
+      <label>Find a packet<input id="packet-search" type="search" placeholder="Person or case ID"></label>
+      <label>Reasoning<select id="packet-mode"><option value="all">Direct and bridge</option><option value="bridge">Bridge: combine premise and rule</option><option value="direct">Direct facts</option></select></label>
+      <label>Sample<select id="packet-split"><option value="test">Held-out lexical families</option><option value="dev">Development families</option><option value="all">All authored cases</option></select></label>
+      <label>Show<select id="packet-filter"><option value="all">All packets</option><option value="disagree">Model methods disagree</option><option value="conflict">Gold conflict cases</option><option value="reviewed">My saved reviews</option><option value="unreviewed">Not yet reviewed</option></select></label>
+    </div>
+    <p id="packet-count" role="status"></p>
+    <label>Evidence packet<select id="packet-select"></select></label>
+    <button id="packet-reset">Reset filters</button>
+    <div id="packet-case"></div>
+    <form id="packet-review">
+      <h3>Your review</h3>
+      <p class="caption">Personal notes stay in this browser until you export. They never alter the experimental gold.</p>
+      <label>Disposition<select id="packet-disposition"><option value="other">Undecided / other</option><option value="accept">Accept for this restricted packet</option><option value="conflict">Escalate conflicting evidence</option><option value="insufficient">Request missing evidence</option></select></label>
+      <label>Review note<textarea id="packet-note" rows="3" maxlength="2000" placeholder="Which premise or rule determines your decision?"></textarea></label>
+      <div class="packet-actions"><button type="submit">Save review locally</button><button type="button" id="packet-remove">Remove saved review</button><button type="button" id="packet-undo" hidden>Undo removal</button><button type="button" id="packet-json">Export current packet JSON</button><button type="button" id="packet-markdown">Export current packet Markdown</button></div>
+      <p id="packet-save-status" role="status"></p>
+      <p id="packet-storage-status" role="status"></p>
+    </form>
+  </div>
+</div>

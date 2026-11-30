@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "unique_calls": 1200,
+  "logical_calls": 1536,
+  "load_seconds": 3.3296177909978724,
+  "session_seconds": 65.71679674999905,
+  "completed_utc": "2026-11-30T10:51:07.970465+00:00",
+  "scores_sha256": "d70e2604a952c6ac47116ccda9e3a8d92cd659766bf6be0cfdebe6aff85b5f7f",
+  "max_tokens": 66
+}

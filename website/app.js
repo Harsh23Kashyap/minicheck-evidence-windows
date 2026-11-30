@@ -177,7 +177,7 @@
       .querySelector(".parcel")
       .animate(
         [{ transform: "translateX(0)" }, { transform: "translateX(236px)" }],
-        { duration: 2200, easing: "cubic-bezier(.22,1,.36,1)", iterations: 2 },
+        { duration: 2200, easing: "cubic-bezier(.22,1,.36,1)", iterations: 1 },
       );
   }
   function adaptScale() {
@@ -237,6 +237,7 @@
       paused = !paused;
       $("motion").textContent = paused ? "Enable motion" : "Pause motion";
       $("motion").setAttribute("aria-pressed", String(paused));
+      document.dispatchEvent(new CustomEvent("ui-motion-paused", { detail: paused }));
       if (paused) animation?.pause();
       else if (sceneVisible && animation?.playState === "paused")
         animation.play();
@@ -271,7 +272,6 @@
         : "Pause motion";
     $("motion").disabled = reduced.matches;
     $("motion").setAttribute("aria-pressed", String(paused));
-    replay();
     observeScene();
   });
   document.addEventListener("ui-font-scale", adaptScale);
@@ -298,6 +298,5 @@
   });
   render();
   adaptScale();
-  replay();
   observeScene();
 })();

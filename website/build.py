@@ -142,9 +142,11 @@ content = content.replace("/* STYLE */", (WEB / "style.css").read_text() + "\n" 
     "/* DATA */", json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")
 )
 app = (WEB / "app.js").read_bytes()
-content = content.replace("VERSION", hashlib.sha256(app).hexdigest()[:12]).replace(
+content = content.replace("app.js?v=VERSION", "app.js?v=" + hashlib.sha256(app).hexdigest()[:12]).replace(
     "<!-- EDITOR -->", (WEB / "editor.html").read_text()
 )
+for label in ["Original accuracy comparison", "Original score distribution", "Original fixes and regressions"]:
+    content = content.replace('<div class="chart-frame">', f'<div class="chart-frame" role="region" tabindex="0" aria-label="{label}, scroll horizontally">', 1)
 from conflict_build import build as build_conflict
 content = build_conflict(content, OUT)
 (OUT / "index.html").write_text(content)

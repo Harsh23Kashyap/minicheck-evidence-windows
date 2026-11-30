@@ -1,3 +1,4 @@
+<h2>Review a signed packet</h2>
 <div id="packet-app" aria-busy="true">
   <p id="packet-status" role="status">Open the desk to load the saved evidence packets.</p>
   <button id="packet-retry" hidden>Retry loading evidence</button>
@@ -11,14 +12,14 @@
     </div>
     <p id="packet-count" role="status"></p>
     <label>Evidence packet<select id="packet-select"></select></label>
-    <button id="packet-reset">Reset filters</button>
+    <button id="packet-reset">Reset filters</button><button type="button" id="packet-undo" hidden>Undo removal</button>
     <div id="packet-case"></div>
     <form id="packet-review">
       <h3>Your review</h3>
       <p class="caption">Personal notes stay in this browser until you export. They never alter the experimental gold.</p>
       <label>Disposition<select id="packet-disposition"><option value="other">Undecided / other</option><option value="accept">Accept for this restricted packet</option><option value="conflict">Escalate conflicting evidence</option><option value="insufficient">Request missing evidence</option></select></label>
       <label>Review note<textarea id="packet-note" rows="3" maxlength="2000" placeholder="Which premise or rule determines your decision?"></textarea></label>
-      <div class="packet-actions"><button type="submit">Save review locally</button><button type="button" id="packet-remove">Remove saved review</button><button type="button" id="packet-undo" hidden>Undo removal</button><button type="button" id="packet-json">Export current packet JSON</button><button type="button" id="packet-markdown">Export current packet Markdown</button></div>
+      <div class="packet-actions"><button type="submit">Save review locally</button><button type="button" id="packet-remove">Remove saved review</button><button type="button" id="packet-json">Export current packet JSON</button><button type="button" id="packet-markdown">Export current packet Markdown</button></div>
       <p id="packet-save-status" role="status"></p>
       <p id="packet-storage-status" role="status"></p>
     </form>

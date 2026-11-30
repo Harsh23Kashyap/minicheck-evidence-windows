@@ -1,5 +1,6 @@
 export const STATES = ['supported-only', 'refuted-only', 'both', 'neither'];
 export const LABELS = { 'supported-only': 'Support only', 'refuted-only': 'Explicit negative support only', both: 'Support and conflict', neither: 'Neither derived' };
+export const PROXY_LABELS = { 'supported-only':'Positive channel only', 'refuted-only':'Negative channel only', both:'Both channels above threshold', neither:'Neither channel above threshold' };
 
 export function derivePacket(row, included = [true, true]) {
   const facts = new Map(), rules = [];
@@ -99,7 +100,7 @@ export function packetMarkdown(packet) {
   const note = packet.personal_review.note.replace(/\r/g, '');
   return [`# Personal evidence review: ${r.id}`, '', `Claim: ${r.positive_claim}`, `Exact restricted proof: ${LABELS[packet.proof.state]}`, '',
     ...[...(packet.selected.order === 'ba' ? [1, 0] : [0, 1])].map(i => `Block ${i ? 'B' : 'A'} (${packet.selected.included[i] ? 'included' : 'excluded'}): ${r.blocks[i]}`), '',
-    `Saved fragment state: ${LABELS[r.methods.fragment.state]}`, `Saved full joined maximum state: ${LABELS[r.methods.joined.state]}`, packet.model_scope, '',
+    `Saved fragment proxy: ${PROXY_LABELS[r.methods.fragment.state]}`, `Saved full joined maximum proxy: ${PROXY_LABELS[r.methods.joined.state]}`, packet.model_scope, '',
     `Personal disposition: ${packet.personal_review.disposition}`, 'Personal note (verbatim):', '```text', note.replace(/```/g, '` ` `'), '```', '',
     `Cohort SHA256: ${packet.cohort_sha256}`, `Analysis SHA256: ${packet.analysis_sha256}`, `Registration SHA256: ${packet.registration_sha256}`, '', packet.limits, ''].join('\n');
 }

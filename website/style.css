@@ -75,10 +75,7 @@ button:hover {
 }
 button,
 a {
-  transition:
-    background 0.16s,
-    color 0.16s,
-    border-color 0.16s;
+  transition: border-color 0.16s;
 }
 h1,
 h2,

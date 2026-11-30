@@ -23,21 +23,15 @@
     <a class="skip" href="#packet-depth">Skip to evidence packet review</a>
     <main id="ui-content">
       <header class="wrap masthead">
-        <a class="wordmark" href="#"
-          >Evidence Windows<span>MiniCheck study</span></a
-        >
-        <nav aria-label="Main">
-          <a href="#packet-depth">Review a packet</a><a href="#comparison-depth">Results</a
-          ><a href="#methods-depth">Methods</a
-          ><button id="motion" aria-pressed="false">Pause motion</button
-          ><button id="theme">Dark theme</button>
-        </nav>
+        <a class="wordmark" href="#">Evidence Windows<span>MiniCheck study</span></a>
+        <nav aria-label="Main"><a href="#packet-depth">Review a packet</a><a href="#comparison-depth">Results</a><a href="#methods-depth">Methods</a></nav>
+        <button id="theme">Dark theme</button>
       </header>
       <section class="wrap opening">
         <p class="eyebrow">Evidence Windows · a signed-evidence diagnostic</p>
         <h1>What if the evidence supports both sides?</h1>
-        <p class="lead">A premise and a rule can jointly support a claim. Another rule can support its negation. Inspect both paths before treating a support score as a verdict.</p>
-        <p class="opening-result"><strong>Joining evidence did not recover split proofs.</strong> Both methods scored 16/64 (25%) on the held-out bridge task. Joined versus fragment: 0.0 pp, 95% interval −4.7 to +4.7 pp. Neither recovered a conflict case.</p>
+        <p class="lead">A claim can have support and conflicting evidence. Trace both before relying on a support score.</p>
+        <p class="opening-result"><strong>Joining evidence tied fragment scoring:</strong> 16/64 correct (25%) each on held-out split proofs. Difference 0.0 pp (95% interval −4.7 to +4.7). Neither recovered a conflict case.</p>
         <a class="primary" href="#packet-depth">Inspect one evidence packet <span aria-hidden="true">↗</span></a>
         <p class="caption">Authored restricted-grammar cases · one fixed MiniCheck checkpoint · saved inference. These results concern a new four-state proxy, with shared grammar and fixture wording limitations; they do not measure the paper’s original binary benchmark.</p>
         <p class="byline">Harsh Kashyap · Independent study with Codex assistance · following <a href="https://aclanthology.org/2024.emnlp-main.499/">Tang, Laban and Durrett’s MiniCheck</a></p>
@@ -317,6 +311,7 @@ uv run python website/build.py</code></pre>
       </section>
       </details>
       <footer class="wrap footer">
+        <button id="motion" aria-pressed="false">Pause all motion</button>
         <p>
           Harsh Kashyap · Independent study with Codex assistance<br />No NYU
           affiliation or endorsement implied

@@ -30,6 +30,6 @@ The public website rebuild needs only committed short excerpts and saved outputs
 
 ## Boundaries
 
-This is a saved-result inspection tool, not a live fact-checking API. Benchmark support is relative to the provided source and its labels. There is no paper-training reproduction, full-benchmark score, clinical guarantee, NYU affiliation or endorsement. Code and study implementation were produced with Codex assistance. The MIT license covers this new implementation; original datasets, model weights, paper and upstream reference code retain their own rights/licenses. Short attributed excerpts are used for research illustration; complete source articles are not redistributed.
+This is a saved-result inspection tool, not a live fact-checking API. Benchmark support is relative to the provided source and its labels. There is no paper-training reproduction, full-benchmark score, clinical guarantee, NYU affiliation or endorsement.  The MIT license covers this new implementation; original datasets, model weights, paper and upstream reference code retain their own rights/licenses. Short attributed excerpts are used for research illustration; complete source articles are not redistributed.
 
 No correspondence or resume is included in this public research package.

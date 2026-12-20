@@ -12,6 +12,9 @@ The frozen protocol compares default 500-word maximum-support chunks, 180-word w
 
 Python 3.11 and uv are required. Read [the protocol](PROTOCOL.md) before regenerating outputs. Public files come from the original authors; no gated dataset mirror is used.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
     uv sync --frozen
     uv run python scripts/acquire.py
     uv run python scripts/download_model.py

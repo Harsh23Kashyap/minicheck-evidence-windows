@@ -1,10 +1,11 @@
 """Keep frozen study checks separate from reviewed presentation-source changes."""
 from pathlib import Path
-import hashlib,json,re,subprocess
+import argparse,hashlib,json,re,subprocess
 ROOT=Path(__file__).resolve().parents[1]
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 def digest(data):return hashlib.sha256(data).hexdigest()
 def main():
+ parser=argparse.ArgumentParser();parser.add_argument("--workflows-only",action="store_true");args=parser.parse_args()
  record=json.loads((ROOT/'presentation/source-copy-edits.json').read_text());baseline=record['baseline']
  present=subprocess.run(['git','cat-file','-e',baseline+'^{commit}'],cwd=ROOT,capture_output=True)
  if present.returncode:subprocess.run(['git','fetch','--depth=1','origin',baseline],cwd=ROOT,check=True)
@@ -22,8 +23,13 @@ def main():
   assert re.findall(rb'\d+(?:\.\d+)?',before)==re.findall(rb'\d+(?:\.\d+)?',after),name
  for name,expected in workflow_record['files'].items():
   assert name.startswith('.github/workflows/') and name.endswith(('.yml','.yaml')),name
-  assert digest((ROOT/name).read_bytes())==expected,name
-  (ROOT/name).write_bytes(git('show',baseline+':'+name))
+  original=git('show',baseline+':'+name)
+  assert digest(git('show','HEAD:'+name))==expected,name
+  assert digest((ROOT/name).read_bytes()) in {expected,digest(original)},name
+  (ROOT/name).write_bytes(original)
+ if args.workflows_only:
+  print(json.dumps({'original_workflows_restored':len(workflow_record['files']),'reviewed_template_sources_preserved':True}))
+  return
  # The existing study validators expect original prose as well as original data.
  # Restore only reviewed presentation inputs in this disposable build checkout.
  for name in record['files']:(ROOT/name).write_bytes(git('show',baseline+':'+name))

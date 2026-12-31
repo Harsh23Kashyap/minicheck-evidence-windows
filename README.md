@@ -1,5 +1,7 @@
 # Evidence Windows
 
+[Interactive review](https://harsh23kashyap.github.io/minicheck-evidence-windows/upgraded/)
+
 [Open the hosted workbench](https://harsh23kashyap.github.io/minicheck-evidence-windows/). [Read the UI/a11y/performance review](website/UI-REVIEW.md).
 
 A bounded MiniCheck inference study: does reconnecting neighboring evidence windows change support decisions? All 160 sampled cases were scored locally with a pinned checkpoint. On 96 held-out diagnostic cases, original chunks reached 70.83% balanced accuracy, small windows 66.67%, and neighboring pairs 68.75%. The extension did not beat the original policy: one fix and three regressions. [Findings](FINDINGS.md) retain the negative result, uncertainty and runtime/loader limits.

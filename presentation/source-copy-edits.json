@@ -4,7 +4,9 @@
   "files": {
     "README.md": {
       "before": "89f8c425250de291983478c7048f9281b67b251b387e761b43dc877599199c83",
-      "after": "bd5d5c19612dcb5666ef039af84e45ff5a8c80d8b984538f2866fedf971d1c39"
+      "after": "cff7550dadab9835200b2bf3e9c85dc5f2026a1329c279ebc7a1b345c47d519f",
+      "website_navigation": "[Interactive review](https://harsh23kashyap.github.io/minicheck-evidence-windows/upgraded/)",
+      "before_navigation": "bd5d5c19612dcb5666ef039af84e45ff5a8c80d8b984538f2866fedf971d1c39"
     },
     "website/template.html": {
       "before": "19b1fdc9ce8344a11eb7a8c77001b01cf0acabca3af416ca7fc5fb4bd46b4a9b",

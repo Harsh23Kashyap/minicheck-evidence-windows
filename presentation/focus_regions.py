@@ -20,10 +20,30 @@ class FocusRegions(HTMLParser):
   self.feed(self.source);text=self.source
   for start,extra in reversed(self.edits):text=text[:start]+extra+text[start:]
   return text
+keyboard_pan = """<script id="study-horizontal-scroll">
+document.addEventListener('keydown', (event) => {
+  const region = event.target;
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
+      || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return;
+  if (!(region instanceof HTMLElement)
+      || !region.matches(':is(.chart-frame,.chart-scroll,#path-region)[tabindex="0"]')
+      || region.scrollWidth <= region.clientWidth + 1) return;
+
+  const previous = region.scrollLeft;
+  const step = Math.max(40, Math.floor(region.clientWidth / 4));
+  region.scrollBy({left: event.key === 'ArrowRight' ? step : -step, behavior: 'instant'});
+  if (region.scrollLeft !== previous) event.preventDefault();
+});
+</script>"""
 count=0
 for p in root.rglob('*.html'):
  parser=FocusRegions(p.read_text());new=parser.edited()
- if parser.edits:p.write_text(new);count+=len(parser.edits)
+ if parser.edits:
+  assert '</body>' in new
+  before,after=new.rsplit('</body>',1)
+  new=before+keyboard_pan+'\n</body>'+after
+  p.write_text(new)
+  count+=len(parser.edits)
 for p in sorted(root.rglob('*manifest*.json'),key=lambda p:len(p.parts),reverse=True):
  try:outer=json.loads(p.read_text());data=outer.get('files',outer)
  except Exception:continue
@@ -32,4 +52,4 @@ for p in sorted(root.rglob('*manifest*.json'),key=lambda p:len(p.parts),reverse=
  for name in data:data[name]=hashlib.sha256((p.parent/name).read_bytes()).hexdigest()
  p.write_text(json.dumps(outer,indent=2)+'\n')
 assert count>0,'No matching original figures'
-print('Keyboard focus added to',count,'wide figures; records and calculation scripts unchanged.')
+print(f'Keyboard focus and horizontal panning added to {count} wide figures.')

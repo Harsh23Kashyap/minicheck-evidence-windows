@@ -4,6 +4,8 @@ from html.parser import HTMLParser
 import argparse, hashlib, json, re
 
 REPLACEMENTS = {
+    'A local MiniCheck experiment on real, labelled summaries.': 'I tested MiniCheck on labelled summaries to see how the choice of evidence window changes its support decisions.',
+    'A claim can have support and conflicting evidence. Trace both before relying on a support score.': 'A source can both support and contradict a claim. Open a saved case to see the evidence on each side.',
     'What it set out to do.': 'Research question.',
     'Method in plain terms.': 'Method.',
     'What this application can establish': 'What the results show',
@@ -122,6 +124,7 @@ def visible_focus(source):
     # Redirect-only index files have no interactive surface.
     if parser.head_end is None: return source
     style='<style id="study-focus-visibility">\n@layer study-focus-visibility {\n  :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible {\n    outline: 2px solid #ffffff !important;\n    outline-offset: 2px !important;\n    box-shadow: 0 0 0 4px #24342d !important;\n  }\n}\n</style>\n'
+    style += '<style id="study-narrow-layout">\n@media (max-width: 480px) {\n  #method h2, #methods-depth h2, h1 { overflow-wrap: anywhere; }\n  .opening > *, #packet-controls > * { min-width: 0; }\n  #packet-controls label:has(> select) { min-width: 0; overflow: clip; }\n  #packet-controls select { min-width: 0; width: 100%; }\n}\n</style>\n'
     return source[:parser.head_end]+style+source[parser.head_end:]
 
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()

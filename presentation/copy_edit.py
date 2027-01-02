@@ -1,7 +1,7 @@
 """Apply reviewed copy edits to HTML text without changing scripts or saved data."""
 from pathlib import Path
 from html.parser import HTMLParser
-import argparse, hashlib, json, re
+import argparse, base64, hashlib, json, re
 
 REPLACEMENTS = {
     'A local MiniCheck experiment on real, labelled summaries.': 'I tested MiniCheck on labelled summaries to see how the choice of evidence window changes its support decisions.',
@@ -177,7 +177,13 @@ def mobile_replay_scripts(root):
             continue
         assert source.count(old) == 1
         repaired = source.replace(old, new, 1)
-        hashes[path.parent] = (hashlib.sha256(source.encode()).hexdigest()[:12], hashlib.sha256(repaired.encode()).hexdigest()[:12])
+        old_digest = hashlib.sha256(source.encode())
+        new_digest = hashlib.sha256(repaired.encode())
+        hashes[path.parent] = (
+            old_digest.hexdigest()[:12], new_digest.hexdigest()[:12],
+            base64.b64encode(old_digest.digest()).decode(),
+            base64.b64encode(new_digest.digest()).decode(),
+        )
         path.write_text(repaired)
     return hashes
 
@@ -190,8 +196,9 @@ def main():
     for path in sorted(root.rglob('*.html')):
         old=path.read_text();new=CopyEditor(old).edited()
         if path.parent in hashes:
-            previous, current = hashes[path.parent]
+            previous, current, old_sri, new_sri = hashes[path.parent]
             new=new.replace(f'app.js?v={previous}',f'app.js?v={current}')
+            new=new.replace(f'sha256-{old_sri}',f'sha256-{new_sri}')
         if path.name == "index.html": new=mobile_window_figure(visible_focus(new))
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})

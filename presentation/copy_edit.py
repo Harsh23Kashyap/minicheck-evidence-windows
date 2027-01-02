@@ -129,13 +129,70 @@ def visible_focus(source):
 
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
+def mobile_window_figure(html):
+    if 'id="replay"' not in html or 'class="parcel"' not in html:
+        return html
+    cards = """<ol class="phone-window-flow" role="list" aria-label="Evidence-window explanation">
+  <li><strong>Read the source</strong><p>Start with the same document for each scoring method.</p><span class="phone-window-parcel" aria-hidden="true"></span></li>
+  <li><strong>Check 180-word windows</strong><p>Score each passage separately.</p></li>
+  <li><strong>Check neighboring windows together</strong><p>Join adjacent passages when evidence may cross the cut.</p></li>
+</ol>
+"""
+    marker = '</svg>'
+    parcel = html.index('class="parcel"')
+    end = html.index(marker, parcel) + len(marker)
+    html = html[:end] + cards + html[end:]
+    style = """<style id="phone-window-flow-style">
+.phone-window-flow { display:none; margin:1rem 0; padding:0; list-style:none; }
+.phone-window-flow li { position:relative; border:1px solid #bdb1a7; background:#f8f4ef; color:#26332e; border-radius:9px; padding:.65rem .85rem; }
+.phone-window-flow li + li { margin-top:.75rem; }
+.phone-window-flow p { margin:.15rem 0 0; font-size:calc(.95rem * var(--font-scale,1)); }
+.phone-window-parcel { position:absolute; bottom:-.22rem; right:.8rem; width:.5rem; height:.5rem; border-radius:50%; background:#a54033; }
+@media (max-width:600px) {
+  .desk > svg { display:none; }
+  .phone-window-flow { display:block; }
+}
+.large-type .phone-window-flow { display:block; }
+</style>
+"""
+    assert '</head>' in html
+    return html.replace('</head>', style + '</head>', 1)
+
+
+def mobile_replay_scripts(root):
+    hashes = {}
+    old = """    animation = document
+      .querySelector(".parcel")
+      .animate(
+        [{ transform: "translateX(0)" }, { transform: "translateX(236px)" }],"""
+    new = """    const mobileParcel = document.querySelector(".phone-window-parcel");
+    const mobile = Boolean(mobileParcel?.getClientRects().length);
+    const parcel = mobile ? mobileParcel : document.querySelector(".parcel");
+    if (!parcel) return;
+    animation = parcel.animate(
+        [{ transform: "translate(0,0)" }, { transform: mobile ? "translateY(36px)" : "translateX(236px)" }],"""
+    for path in root.rglob('app.js'):
+        source = path.read_text()
+        if old not in source:
+            continue
+        assert source.count(old) == 1
+        repaired = source.replace(old, new, 1)
+        hashes[path.parent] = (hashlib.sha256(source.encode()).hexdigest()[:12], hashlib.sha256(repaired.encode()).hexdigest()[:12])
+        path.write_text(repaired)
+    return hashes
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('site');args=parser.parse_args();root=Path(args.site)
     assert (root/'index.html').is_file()
+    hashes=mobile_replay_scripts(root)
     changes=[]
     for path in sorted(root.rglob('*.html')):
         old=path.read_text();new=CopyEditor(old).edited()
-        if path.name == "index.html": new=visible_focus(new)
+        if path.parent in hashes:
+            previous, current = hashes[path.parent]
+            new=new.replace(f'app.js?v={previous}',f'app.js?v={current}')
+        if path.name == "index.html": new=mobile_window_figure(visible_focus(new))
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)

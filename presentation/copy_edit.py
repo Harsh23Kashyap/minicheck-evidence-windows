@@ -188,6 +188,41 @@ def mobile_replay_scripts(root):
     return hashes
 
 
+def readable_paired_changes(html):
+    target = re.search(r'<div class="chart-frame"[^>]*><svg[^>]+aria-label="Fixes and regressions compared with original chunks[^"]*"[^>]*>.*?</svg><table[^>]*><caption>Paired test changes relative to original chunks</caption>.*?</table>', html, re.S)
+    if not target or 'class="phone-paired-changes"' in html:
+        return html
+    rows = re.findall(r'<tr><th scope="row">([^<]+)</th><td>(\d+)</td><td>(\d+)</td><td>([^<]+)</td></tr>', target[0])
+    assert rows, 'Paired outcome rows missing'
+    scale = max(1, *(int(count) for _, fixed, regressed, _ in rows for count in (fixed, regressed)))
+    groups = []
+    for policy, fixed, regressed, interval in rows:
+        lines = []
+        for category, count in (("Fixes", fixed), ("Regressions", regressed)):
+            width = 100 * int(count) / scale
+            lines.append(f'<div class="paired-measure"><span>{category}</span><strong>{count}</strong><div class="paired-track" aria-hidden="true"><i style="--bar: {width:.4f}%"></i></div></div>')
+        groups.append(f'<section><h4>{policy}</h4>{"".join(lines)}<p>95% interval for balanced accuracy difference: {interval}</p></section>')
+    panel = '<div class="phone-paired-changes" aria-label="Paired test changes">' + "".join(groups) + '</div>'
+    style = """
+<style id="phone-paired-changes-style">
+.phone-paired-changes { display: none; }
+@media (max-width: 600px) {
+  .paired-change-source > svg { display: none; }
+  .phone-paired-changes { display: grid; gap: 1rem; margin-block: 1rem; font-size: 1rem; }
+  .phone-paired-changes section { padding-block: .75rem; border-top: 1px solid currentColor; }
+  .phone-paired-changes h4, .phone-paired-changes p { margin: 0; }
+  .paired-measure { display: grid; grid-template-columns: 1fr auto; gap: .3rem .75rem; margin-block: .45rem; }
+  .paired-track { grid-column: 1 / -1; height: .5rem; background: #dcd5ce; }
+  .paired-track i { display: block; width: var(--bar); height: 100%; background: #426e64; }
+  .paired-measure + .paired-measure .paired-track i { background: #983d34; }
+}
+</style>
+"""
+    updated = target[0].replace('class="chart-frame"', 'class="chart-frame paired-change-source"', 1)
+    html = html[:target.start()] + panel + updated + html[target.end():]
+    return html.replace('</head>', style + '</head>', 1)
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('site');args=parser.parse_args();root=Path(args.site)
     assert (root/'index.html').is_file()
@@ -199,7 +234,7 @@ def main():
             previous, current, old_sri, new_sri = hashes[path.parent]
             new=new.replace(f'app.js?v={previous}',f'app.js?v={current}')
             new=new.replace(f'sha256-{old_sri}',f'sha256-{new_sri}')
-        if path.name == "index.html": new=mobile_window_figure(visible_focus(new))
+        if path.name == "index.html": new=readable_paired_changes(mobile_window_figure(visible_focus(new)))
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
